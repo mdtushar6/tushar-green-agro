@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Safe zone 24..84 centered emblem -->
+    <!-- Sunrise Gold (#D4AF37) Orbit Crest & Sun Orb -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M56.2,30.2 C63.6,25.5 73.6,27.8 77.8,35.4 C73.0,29.9 63.6,28.3 56.7,31.8 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M67.8,34.4 m-4.0,0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0" />
+
+    <!-- Emerald Agro Leaf (#10B981) -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M25.0,67.8 C27.0,44.8 39.8,27.4 59.2,23.5 C57.6,43.8 47.0,61.4 30.0,69.4 Z" />
+    <!-- Crisp Leaf Midrib (#FFFFFF) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.92"
+        android:pathData="M29.4,65.9 C38.2,54.6 46.8,42.7 55.3,29.0 C47.7,43.4 39.4,55.5 31.0,67.0 Z" />
+
+    <!-- Dual Livestock Crest: Rear Cattle Silhouette (Soft Mint) -->
+    <path
+        android:fillColor="#D1FAE5"
+        android:fillAlpha="0.36"
+        android:pathData="M47.9,67.3 L48.6,55.2 C49.1,49.4 52.3,44.8 57.4,42.7 C56.7,39.2 57.8,36.0 60.6,34.6 C59.7,37.4 60.4,39.7 62.3,41.1 C65.1,40.9 68.1,42.0 69.9,44.1 L71.8,46.9 C72.3,48.3 71.3,50.1 69.5,50.6 L66.2,51.1 L65.8,67.3 Z" />
+
+    <!-- Separation Gap Cut (#064E3B) -->
+    <path
+        android:fillColor="#064E3B"
+        android:pathData="M52.5,67.5 C53.4,56.8 57.1,48.5 64.8,45.3 C58.5,49.4 54.9,57.3 54.1,67.5 Z" />
+
+    <!-- Primary White Goat Silhouette (#FFFFFF) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54.1,67.3 C54.4,57.8 57.1,52.0 61.5,48.8 C60.1,44.3 61.8,39.4 65.8,37.6 C63.9,41.1 64.1,44.4 65.8,46.5 C67.6,46.2 69.5,46.5 71.1,47.4 C73.9,45.3 76.9,45.3 78.3,46.5 C76.7,48.8 75.2,50.1 73.9,50.8 L78.5,53.9 C79.5,54.6 79.5,55.9 78.5,57.1 L76.0,59.4 C74.8,60.3 73.2,60.1 72.0,59.2 C72.5,60.6 72.0,62.0 70.8,62.9 L71.3,67.3 Z" />
+
+    <!-- Eye Cutout -->
+    <path
+        android:fillColor="#064E3B"
+        android:pathData="M72.0,52.4 m-0.95,0 a0.95,0.95 0 1,0 1.9,0 a0.95,0.95 0 1,0 -1.9,0" />
+
+    <!-- Premium Gold Horizon Bridge -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M27.3,74.5 Q53.5,68.0 79.7,74.5 Q53.5,70.5 27.3,74.5 Z" />
+</vector>

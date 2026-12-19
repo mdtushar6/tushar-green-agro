@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.goatfarm.manager.** { *; }
+-dontwarn com.google.zxing.**

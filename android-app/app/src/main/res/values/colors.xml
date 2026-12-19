@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tga_forest">#064E3B</color>
+    <color name="tga_emerald">#10B981</color>
+    <color name="tga_teal">#00695C</color>
+    <color name="tga_gold">#D4AF37</color>
+    <color name="tga_navy">#0B1924</color>
+</resources>

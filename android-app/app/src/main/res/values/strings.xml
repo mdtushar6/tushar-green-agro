@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tushar Green Agro</string>
+    <string name="subtitle">খামার ব্যবস্থাপনা (অফলাইন)</string>
+    <string name="dashboard">ড্যাশবোর্ড</string>
+    <string name="animals">পশু ব্যবস্থাপনা</string>
+    <string name="poultry">পোলট্রি ও পাখি</string>
+    <string name="health">স্বাস্থ্য ও চিকিৎসা</string>
+    <string name="finance">হিসাব ও অর্থ</string>
+    <string name="settings">সেটিংস</string>
+</resources>

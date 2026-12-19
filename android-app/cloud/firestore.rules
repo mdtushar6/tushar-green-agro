@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function role(farm) { return get(/databases/$(database)/documents/farms/$(farm)/members/$(request.auth.uid)).data.role; }
+    function owner(farm) { return signedIn() && get(/databases/$(database)/documents/farms/$(farm)).data.owner == request.auth.uid; }
+    function member(farm) { return signedIn() && (owner(farm) || role(farm) in ['manager', 'worker']); }
+
+    match /farms/{farm} {
+      allow create: if signedIn() && request.resource.data.owner == request.auth.uid;
+      allow read: if member(farm);
+      allow update: if owner(farm) && request.resource.data.owner == resource.data.owner;
+      allow delete: if false;
+
+      match /members/{uid} {
+        allow read: if owner(farm) || (signedIn() && request.auth.uid == uid);
+        allow create, update: if owner(farm) && request.resource.data.role in ['manager', 'employee', 'worker'];
+        allow delete: if owner(farm);
+      }
+
+      match /records/{id} {
+        allow read: if member(farm);
+        allow create, update: if owner(farm) || (signedIn() && role(farm) == 'manager');
+        allow delete: if owner(farm);
+      }
+
+      match /shares/{shareCode} {
+        allow read: if signedIn();
+        allow create, update, delete: if owner(farm);
+      }
+    }
+  }
+}

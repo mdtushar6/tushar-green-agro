@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <title>Tushar Green Agro — Master Logo</title>
+  <defs>
+    <radialGradient id="tgaBaseGrad" cx="30%" cy="22%" r="88%">
+      <stop offset="0%" stop-color="#00695C" />
+      <stop offset="52%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#0B1924" />
+    </radialGradient>
+    <linearGradient id="tgaLeafGrad" x1="170" y1="730" x2="560" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00695C" />
+      <stop offset="45%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="tgaGoldGrad" x1="250" y1="220" x2="820" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B48A1E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Crest Squircle -->
+  <rect x="24" y="24" width="976" height="976" rx="232" fill="url(#tgaBaseGrad)" />
+  <rect x="44" y="44" width="936" height="936" rx="214" stroke="url(#tgaGoldGrad)" stroke-opacity="0.30" stroke-width="5" />
+
+  <!-- Subtle Midnight Field Band -->
+  <path
+    d="M116 742 C294 668 518 658 908 738 L908 820 C908 874 864 918 810 918 L214 918 C160 918 116 874 116 820 Z"
+    fill="#0B1924"
+    fill-opacity="0.46"
+  />
+
+  <!-- Premium Gold Sunrise Orb + Sleek Orbit Crest (Closed clean geometry) -->
+  <g id="sunrise-horizon">
+    <path
+      d="M542 260 C626 206 740 232 788 318 C734 256 626 238 548 278 Z"
+      fill="url(#tgaGoldGrad)"
+    />
+    <circle cx="674" cy="306" r="44" fill="url(#tgaGoldGrad)" />
+    <!-- Sleek Tapered Gold Horizon Bridge -->
+    <path
+      d="M214 762 Q512 690 810 762 Q512 714 214 762 Z"
+      fill="url(#tgaGoldGrad)"
+    />
+  </g>
+
+  <!-- Main Emerald Agro Leaf with Crisp Midrib -->
+  <g id="agro-leaf">
+    <path
+      d="M188 688 C210 426 356 228 576 184 C558 414 438 614 244 706 Z"
+      fill="url(#tgaLeafGrad)"
+    />
+    <!-- Crisp Tapered Vein -->
+    <path
+      d="M238 666 C338 538 436 402 532 246 C446 410 352 548 256 678 Z"
+      fill="#FFFFFF"
+      fill-opacity="0.90"
+    />
+  </g>
+
+  <!-- Dual Livestock Crest: Cattle Profile (Rear, Teal-Mint) + Goat Profile (Front, Pure White) -->
+  <g id="livestock-silhouettes">
+    <!-- Cattle Head & Shoulder Silhouette -->
+    <path
+      d="M448 682 L456 544 C462 478 498 426 556 402 C548 362 560 326 592 310 C582 342 590 368 612 384 C644 382 678 394 698 418 L720 450 C726 466 714 486 694 492 L656 498 L652 682 Z"
+      fill="#A7F3D0"
+      fill-opacity="0.34"
+    />
+    <!-- Subtle Gap Separation Cut -->
+    <path
+      d="M500 684 C510 562 552 468 640 432 C568 478 528 568 518 684 Z"
+      fill="#064E3B"
+    />
+    <!-- Sleek Horned Goat Profile -->
+    <path
+      d="M518 682 C522 574 552 508 602 472 C586 420 606 364 652 344 C630 384 632 422 652 446 C672 442 694 446 712 456 C744 432 778 432 794 446 C776 472 758 486 744 494 L796 530 C808 538 808 552 796 566 L768 592 C754 602 736 600 722 590 C728 606 722 622 708 632 L714 682 Z"
+      fill="#FFFFFF"
+    />
+    <circle cx="722" cy="512" r="10.5" fill="#064E3B" />
+  </g>
+
+  <!-- Subtle Geometric TGA Monogram in Meadow Base -->
+  <g id="tga-monogram" opacity="0.92">
+    <path
+      d="M398 812 H466 M432 812 V872 M526 812 C498 812 482 826 482 842 C482 860 498 872 524 872 C542 872 552 862 552 844 H524 M574 872 L602 812 L630 872 M584 852 H620"
+      stroke="#FFFFFF"
+      stroke-width="11"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

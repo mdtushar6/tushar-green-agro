@@ -1,0 +1,3181 @@
+TUSHAR AGRO FARM
+
+Complete Application Development, Feature Functionality & UI/UX Specification
+
+আমার জন্য Tushar Agro Farm – Universal Livestock & Poultry Farm Management System নামে একটি পূর্ণাঙ্গ, আধুনিক, নিরাপদ, AI Powered এবং Offline First খামার ব্যবস্থাপনা অ্যাপ তৈরি করো।
+
+অ্যাপটি এমনভাবে তৈরি করবে যেন একজন সাধারণ খামারি থেকে শুরু করে বড় বাণিজ্যিক খামারের মালিক পর্যন্ত সহজে ব্যবহার করতে পারে।
+
+আমি শুধু সুন্দর ডিজাইন, Demo, Prototype বা ফিচারের তালিকা চাই না। প্রতিটি ফিচারের বাস্তব কার্যকারিতা, Database, Calculation, Security, API Integration এবং সম্পূর্ণ ব্যবহারযোগ্য UI চাই।
+
+---
+
+PART A — APPLICATION DESIGN
+
+১. অ্যাপের সাধারণ কনফিগারেশন
+
+- App Name: Tushar Agro Farm
+- Tagline: Smart Farming, Better Future
+- Primary Language: বাংলা
+- Secondary Language: English
+- Currency: বাংলাদেশি টাকা (৳)
+- Time Zone: Asia/Dhaka
+- Date Format: DD/MM/YYYY
+- Weight Units: গ্রাম, কেজি, টন
+- Land Units: শতক, বিঘা, একর, হেক্টর
+- Liquid Units: মিলিলিটার, লিটার
+- Offline First
+- Multi-Farm Management
+- Single Admin + Manager + Worker
+- Gemini AI + Grok AI
+- No Mandatory Login
+- No Mandatory Subscription
+- No Advertisements
+
+ইন্টারনেট না থাকলেও অ্যাপের মূল ফিচারগুলো সম্পূর্ণ কাজ করবে।
+
+শুধু AI, Cloud Sync, Online Sharing, Online Backup, Online Maps এবং Weather Update-এর জন্য ইন্টারনেট প্রয়োজন হবে।
+
+২. সম্পূর্ণ UI/UX Design
+
+অ্যাপের ডিজাইন Premium Professional Agricultural Management Software-এর মতো হবে।
+
+Color System
+
+- Primary Green: #166534
+- Secondary Green: #22C55E
+- Dark Green: #14532D
+- Light Background: #F6F8F5
+- White Card: #FFFFFF
+- Dark Background: #101713
+- Dark Card: #1C2820
+- Primary Text: #17251B
+- Secondary Text: #64748B
+- Success: #16A34A
+- Warning: #F59E0B
+- Error: #DC2626
+- Information: #2563EB
+
+রঙের ব্যবহার
+
+- সুস্থ পশু: সবুজ।
+- অসুস্থ পশু: লাল।
+- গর্ভবতী পশু: বেগুনি।
+- কোয়ারেন্টাইন: কমলা।
+- বিক্রি হওয়া পশু: নীল।
+- মারা যাওয়া পশু: ধূসর।
+- আয়: সবুজ।
+- ব্যয়: লাল।
+- লাভ: সবুজ।
+- ক্ষতি: লাল।
+- জরুরি সতর্কতা: লাল।
+- আসন্ন কাজ: কমলা।
+
+Typography
+
+বাংলা ভাষার জন্য Hind Siliguri অথবা Noto Sans Bengali ব্যবহার করবে।
+
+ইংরেজির জন্য Inter অথবা Roboto ব্যবহার করবে।
+
+- Page Heading: 24–28sp
+- Section Heading: 18–20sp
+- Normal Text: 14–16sp
+- Secondary Text: 12–14sp
+- Dashboard Numbers: 24–32sp
+
+UI Components
+
+- Modern Material 3 Design।
+- Rounded Cards।
+- 16dp Corner Radius।
+- হালকা Shadow।
+- সুন্দর Vector Icons।
+- Bottom Sheet।
+- Floating Action Button।
+- Search Bar।
+- Filter Chips।
+- Dropdown Menu।
+- Date Picker।
+- Time Picker।
+- Interactive Charts।
+- Progress Bar।
+- Loading Skeleton।
+- Empty State।
+- Error State।
+- Confirmation Dialog।
+- Snackbar।
+- Smooth Animation।
+- Responsive Layout।
+
+সব বাটন আঙুল দিয়ে সহজে চাপ দেওয়ার উপযোগী হবে।
+
+অপ্রয়োজনীয় Animation দিয়ে অ্যাপ ভারী করা যাবে না।
+
+৩. App Logo ও Splash Screen
+
+একটি নিজস্ব Professional App Logo তৈরি করো।
+
+লোগোতে থাকবে:
+
+- গরু।
+- ছাগল।
+- মুরগি।
+- সবুজ পাতা।
+- কৃষিজমির প্রতীক।
+
+সবগুলো মিনিমাল ও আধুনিকভাবে ডিজাইন করবে।
+
+Splash Screen-এ মাঝখানে লোগো থাকবে।
+
+নিচে লেখা থাকবে:
+
+Tushar Agro Farm
+
+Smart Farming, Better Future
+
+অ্যাপের Database প্রস্তুত হওয়ার সঙ্গে সঙ্গে Splash Screen শেষ হবে।
+
+৪. First Time Setup
+
+প্রথমবার অ্যাপ চালু করলে Setup Wizard খুলবে।
+
+Step 1: Language
+
+- বাংলা।
+- English।
+
+Step 2: Farm Profile
+
+- খামারের নাম।
+- মালিকের নাম।
+- খামারের লোগো।
+- ঠিকানা।
+- ফোন নম্বর।
+- জমির পরিমাণ।
+
+Step 3: Farm Type
+
+- Goat Farm।
+- Cattle Farm।
+- Dairy Farm।
+- Sheep Farm।
+- Buffalo Farm।
+- Poultry Farm।
+- Duck Farm।
+- Mixed Farm।
+- Custom Farm।
+
+Step 4: Appearance
+
+- Light Mode।
+- Dark Mode।
+- System Theme।
+
+শেষে Start Farming বাটন থাকবে।
+
+Skip Setup বাটনও থাকবে।
+
+প্রথমবার Email, Password, Login, API Key অথবা PIN বাধ্যতামূলক করা যাবে না।
+
+৫. Main Navigation
+
+অ্যাপের নিচে পাঁচটি Bottom Navigation Button থাকবে।
+
+1. Home
+2. Animals
+3. (+) Quick Add
+4. AI Assistant
+5. More
+
+মাঝখানের (+) বাটনটি অন্য বাটনের চেয়ে বড় এবং সবুজ রঙের হবে।
+
+Top App Bar
+
+উপরে থাকবে:
+
+- খামারের লোগো।
+- খামারের নাম।
+- Farm Selector।
+- Search Icon।
+- Notification Bell।
+- Online/Offline Indicator।
+
+More Menu
+
+More বাটনে চাপ দিলে সুন্দর Icon Grid অথবা Navigation Drawer খুলবে।
+
+সেখানে থাকবে:
+
+- Dashboard
+- Animals
+- Poultry
+- Health
+- Breeding
+- Growth
+- Feed
+- Fodder Farm
+- Silage
+- Dairy
+- Eggs
+- Hatchery
+- Finance
+- Sales
+- Inventory
+- Workers
+- Tasks
+- AI Advisor
+- Simulator
+- Weather
+- Reports
+- Notifications
+- Sharing
+- Security
+- Backup
+- Settings
+
+৬. Quick Add (+) System
+
+মাঝখানের (+) বাটনে চাপ দিলে Bottom Sheet খুলবে।
+
+সেখানে Icon সহ থাকবে:
+
+- নতুন পশু তৈরি।
+- নতুন পোলট্রি ব্যাচ।
+- চিকিৎসা যোগ।
+- ওষুধ যোগ।
+- টিকা যোগ।
+- ওজন যোগ।
+- খাবার যোগ।
+- প্রজনন যোগ।
+- আয় যোগ।
+- ব্যয় যোগ।
+- ডিম উৎপাদন।
+- দুধ উৎপাদন।
+- ঘাস সংগ্রহ।
+- স্টক যোগ।
+- কর্মচারী যোগ।
+- কাজ যোগ।
+- রিমাইন্ডার যোগ।
+
+নির্দিষ্ট অপশন নির্বাচন করলে সরাসরি সংশ্লিষ্ট Form খুলবে।
+
+---
+
+PART B — DASHBOARD & ANIMAL MANAGEMENT
+
+৭. Smart Dashboard
+
+Dashboard হবে অ্যাপের Home Screen।
+
+উপরের অংশ
+
+- খামারের নাম।
+- মালিকের নাম।
+- আজকের তারিখ।
+- খামার পরিবর্তনের Dropdown।
+- Notification Bell।
+
+Financial Overview Card
+
+একটি বড় সবুজ Card-এ দেখাবে:
+
+- খামারের মোট সম্পদমূল্য।
+- মোট বিনিয়োগ।
+- মোট আয়।
+- মোট ব্যয়।
+- মোট লাভ-লোকসান।
+
+Summary Cards
+
+দুই কলামের Grid-এ দেখাবে:
+
+- মোট পশু-পাখি।
+- আজকের আয়।
+- আজকের ব্যয়।
+- আজকের লাভ।
+- অসুস্থ পশু।
+- গর্ভবতী পশু।
+- নতুন বাচ্চা।
+- আজকের খাদ্যের প্রয়োজন।
+- দুধ উৎপাদন।
+- ডিম উৎপাদন।
+- খাদ্যের স্টক।
+- ওষুধের স্টক।
+
+প্রতিটি Card-এ Icon, বড় সংখ্যা ও ছোট Description থাকবে।
+
+Card-এ চাপ দিলে সংশ্লিষ্ট বিস্তারিত পেজ খুলবে।
+
+যেমন অসুস্থ পশুর Card-এ চাপ দিলে শুধু অসুস্থ পশুর তালিকা দেখাবে।
+
+Species Overview
+
+প্রজাতিভিত্তিক আলাদা Card থাকবে।
+
+প্রতিটি Card-এ:
+
+- প্রজাতির ছবি বা Icon।
+- মোট সংখ্যা।
+- পুরুষ সংখ্যা।
+- স্ত্রী সংখ্যা।
+- সুস্থ সংখ্যা।
+- অসুস্থ সংখ্যা।
+
+Dashboard Charts
+
+- আয় বনাম ব্যয় Bar Chart।
+- লাভের Line Chart।
+- পশুর সংখ্যা বৃদ্ধির Chart।
+- খাদ্য ব্যবহারের Chart।
+- দুধ উৎপাদনের Chart।
+- ডিম উৎপাদনের Chart।
+- ব্যয়ের Category Donut Chart।
+
+Chart-এ নির্দিষ্ট অংশে চাপ দিলে বিস্তারিত সংখ্যা দেখাবে।
+
+Date Filter থাকবে:
+
+- আজ।
+- গত ৭ দিন।
+- এই মাস।
+- গত মাস।
+- এই বছর।
+- নিজের নির্বাচিত তারিখ।
+
+Upcoming Tasks
+
+Dashboard-এর নিচে দেখাবে:
+
+- আজকের টিকা।
+- আজকের ওষুধ।
+- আসন্ন প্রসব।
+- ঘাস কাটার সময়।
+- কর্মচারীর কাজ।
+- খাদ্য স্টক সতর্কতা।
+- ঋণ ও বিল পরিশোধ।
+
+Dashboard-এর সব সংখ্যা বাস্তব Database থেকে আসবে। কোনো Fake বা Hardcoded Data থাকবে না।
+
+ব্যবহারকারী Card Hide, Show এবং Reorder করতে পারবে।
+
+৮. Animal List Page
+
+প্রতিটি পশুর আলাদা Profile থাকবে।
+
+Animals Page-এর উপরে থাকবে:
+
+- Search Bar।
+- QR Scanner Button।
+- Filter Button।
+- Sort Button।
+- Grid/List View Toggle।
+- মোট পশুর সংখ্যা।
+
+Filter করা যাবে:
+
+- প্রজাতি।
+- জাত।
+- লিঙ্গ।
+- বয়স।
+- ওজন।
+- স্বাস্থ্য অবস্থা।
+- খামার।
+- বিক্রির অবস্থা।
+
+Animal Card Design
+
+প্রতিটি পশুর Card-এ থাকবে:
+
+- পশুর ছবি।
+- পশুর নাম।
+- স্থায়ী Unique ID।
+- প্রজাতি।
+- জাত।
+- বয়স।
+- লিঙ্গ।
+- বর্তমান ওজন।
+- Health Status।
+- QR Icon।
+- তিন ডটের Menu।
+
+Card-এ চাপ দিলে ওই পশুর সম্পূর্ণ Profile খুলবে।
+
+তিন ডটের Menu-তে থাকবে:
+
+- View Profile।
+- Edit Profile।
+- Share Profile।
+- View QR Code।
+- Transfer Animal।
+- Mark as Sold।
+- Archive।
+- Delete।
+
+Edit ও Delete করার জন্য PIN বাধ্যতামূলক হবে।
+
+নিচের ডান পাশে বড় সবুজ Floating (+) Button থাকবে।
+
+৯. Add New Animal Profile
+
+(+) বাটনে চাপ দিলে Add Animal Form খুলবে।
+
+Form-কে কয়েকটি Section-এ ভাগ করবে।
+
+Basic Information
+
+- পশুর নাম।
+- প্রজাতি।
+- জাত।
+- লিঙ্গ।
+- রং।
+- জন্মের তারিখ।
+- নিজস্ব Tag Number।
+
+Physical Information
+
+- জন্মের ওজন।
+- বর্তমান ওজন।
+- উচ্চতা।
+- শারীরিক অবস্থা।
+
+Purchase Information
+
+- ক্রয়ের তারিখ।
+- ক্রয়মূল্য।
+- বিক্রেতার নাম।
+- বিক্রেতার ফোন।
+- বর্তমান আনুমানিক বাজারমূল্য।
+
+Family Information
+
+- বাবা নির্বাচন।
+- মা নির্বাচন।
+- বাবা-মায়ের Unique ID।
+
+Farm Information
+
+- খামার।
+- শেড নম্বর।
+- ঘরের নম্বর।
+- বর্তমান অবস্থান।
+
+Health Information
+
+- সুস্থ।
+- অসুস্থ।
+- গর্ভবতী।
+- কোয়ারেন্টাইন।
+- অন্যান্য।
+
+Media
+
+- ক্যামেরা দিয়ে ছবি তোলা।
+- গ্যালারি থেকে ছবি।
+- একাধিক ছবি।
+- ভিডিও।
+- অতিরিক্ত নোট।
+
+Save Animal বাটনে চাপ দিলে:
+
+১. Database-এ নতুন Animal Record তৈরি হবে।
+
+২. স্বয়ংক্রিয় স্থায়ী Unique ID তৈরি হবে।
+
+৩. QR Code তৈরি হবে।
+
+৪. Barcode তৈরি হবে।
+
+৫. পশুর আলাদা Profile তৈরি হবে।
+
+৬. স্বাস্থ্য, আয়-ব্যয়, খাদ্য, ওজন ও প্রজননের বিভাগ তৈরি হবে।
+
+৭. ক্রয়মূল্য দেওয়া থাকলে সংশ্লিষ্ট আর্থিক রেকর্ড তৈরি হবে।
+
+৮. Dashboard-এর পশুর সংখ্যা আপডেট হবে।
+
+৯. নতুন পশুর Profile খুলবে।
+
+নতুন পশু যোগ করার জন্য PIN লাগবে না।
+
+১০. Permanent Unique Animal ID System
+
+প্রতিটি পশুর একটি আজীবন স্থায়ী পরিচয় থাকবে।
+
+দৃশ্যমান ID-এর উদাহরণ:
+
+- TAF-GT-000001
+- TAF-CT-000002
+- TAF-SH-000003
+- TAF-CK-000004
+
+Database-এর জন্য globally unique UUID ব্যবহার করবে।
+
+একাধিক ডিভাইসে Offline অবস্থায় পশু তৈরি হলেও দৃশ্যমান ID ও Database ID যেন Duplicate না হয়। প্রয়োজন অনুযায়ী Farm/Device Prefix অথবা UUID-ভিত্তিক Short Identifier ব্যবহার করবে।
+
+গুরুত্বপূর্ণ নিয়ম
+
+পশুর নিচের যেকোনো তথ্য পরিবর্তন করলেও ID পরিবর্তন হবে না:
+
+- নাম।
+- ছবি।
+- বয়স।
+- জাত।
+- প্রজাতি।
+- ওজন।
+- স্বাস্থ্য।
+- মূল্য।
+- মালিকানা।
+- খামার।
+- অবস্থান।
+
+একবার তৈরি হওয়ার পর Unique ID Read Only থাকবে।
+
+PIN দিয়েও সাধারণ Edit Form থেকে Unique ID পরিবর্তন করা যাবে না।
+
+পশু মারা গেলে বা বিক্রি হলেও ID পুনরায় ব্যবহার করা যাবে না।
+
+১১. Permanent QR Code & Barcode
+
+নতুন পশু Save করার সঙ্গে সঙ্গে QR Code এবং Barcode তৈরি হবে।
+
+QR Code-এর তথ্য স্থায়ী Animal UUID-এর সঙ্গে যুক্ত থাকবে।
+
+পশুর পরিবর্তনশীল নাম, ওজন বা স্বাস্থ্য তথ্য QR Code-এর মূল Payload-এ রাখা যাবে না।
+
+এতে প্রোফাইল পরিবর্তন করলেও QR Code পরিবর্তন হবে না।
+
+QR Code Page
+
+- বড় QR Code।
+- পশুর ছবি।
+- পশুর নাম।
+- Unique ID।
+- Barcode।
+- Download Button।
+- Share Button।
+- Print Button।
+- PDF Button।
+
+QR Scanner
+
+ক্যামেরা দিয়ে QR স্ক্যান করলে:
+
+- ID যাচাই করবে।
+- Database-এ পশু খুঁজবে।
+- সংশ্লিষ্ট পশুর Profile খুলবে।
+
+পশু পাওয়া না গেলে সুন্দর Error Message দেখাবে।
+
+অন্য খামারের পশু হলে অনুমতি ছাড়া ব্যক্তিগত তথ্য দেখাবে না।
+
+একসঙ্গে একাধিক পশুর QR Tag Print করার সুবিধা থাকবে।
+
+১২. Individual Animal Profile UI
+
+প্রতিটি পশুর Profile Page হবে অ্যাপের অন্যতম গুরুত্বপূর্ণ অংশ।
+
+Profile Header
+
+উপরে থাকবে:
+
+- বড় পশুর ছবি।
+- পশুর নাম।
+- স্থায়ী Unique ID।
+- QR Code।
+- Barcode।
+- Health Status Badge।
+- বয়স।
+- জাত।
+- লিঙ্গ।
+- বর্তমান ওজন।
+- Edit Icon।
+- Share Icon।
+- More Menu।
+
+Financial Summary
+
+চারটি Card থাকবে:
+
+- মোট আয়।
+- মোট ব্যয়।
+- মোট লাভ-লোকসান।
+- বর্তমান আনুমানিক মূল্য।
+
+Profile Sections
+
+সুন্দর Icon Grid অথবা Scrollable Tabs থাকবে:
+
+- Overview।
+- Health।
+- Income।
+- Expenses।
+- Profit & Loss।
+- Feed।
+- Weight।
+- Breeding।
+- Family Tree।
+- Vaccination।
+- Medicine।
+- Production।
+- Media।
+- Documents।
+- Reminders।
+- History।
+
+প্রতিটি Section-এ নিজস্ব (+) Button থাকবে।
+
+Health Section-এর (+) দিয়ে নতুন চিকিৎসা যোগ হবে।
+
+Income Section-এর (+) দিয়ে ওই পশুর আয় যোগ হবে।
+
+Expenses Section-এর (+) দিয়ে ওই পশুর ব্যয় যোগ হবে।
+
+Weight Section-এর (+) দিয়ে ওই পশুর ওজন যোগ হবে।
+
+প্রতিটি রেকর্ডে Animal ID স্বয়ংক্রিয়ভাবে যুক্ত হবে।
+
+ব্যবহারকারীকে বারবার পশু নির্বাচন করতে হবে না।
+
+১৩. Animal Lifetime History
+
+প্রতিটি পশুর Profile-এ Timeline থাকবে।
+
+Timeline-এ তারিখ অনুযায়ী দেখাবে:
+
+- জন্ম।
+- ক্রয়।
+- টিকা।
+- কৃমিনাশক।
+- ওজন বৃদ্ধি।
+- খাদ্য পরিকল্পনা।
+- অসুস্থতা।
+- চিকিৎসা।
+- সুস্থ হওয়া।
+- প্রজনন।
+- গর্ভধারণ।
+- বাচ্চা জন্ম।
+- আয়।
+- ব্যয়।
+- খামার পরিবর্তন।
+- বিক্রি।
+- মৃত্যু।
+
+প্রতিটি Event-এ চাপ দিলে বিস্তারিত তথ্য খুলবে।
+
+পুরোনো রেকর্ড নতুন রেকর্ডের কারণে মুছে যাবে না।
+
+পশু বিক্রি বা মারা গেলে Active Animal List থেকে Archive হবে। কিন্তু সম্পূর্ণ Profile এবং ইতিহাস সংরক্ষিত থাকবে।
+
+---
+
+PART C — HEALTH & VETERINARY
+
+১৪. Health Dashboard
+
+Health Page-এর উপরে Summary Card থাকবে:
+
+- মোট সুস্থ পশু।
+- মোট অসুস্থ পশু।
+- চিকিৎসাধীন পশু।
+- কোয়ারেন্টাইনে থাকা পশু।
+- আজকের ওষুধ।
+- আসন্ন টিকা।
+- আসন্ন কৃমিনাশক।
+- মোট চিকিৎসা খরচ।
+
+নিচে অসুস্থ পশুর Card থাকবে।
+
+Card-এ দেখাবে:
+
+- পশুর ছবি।
+- নাম।
+- ID।
+- রোগের নাম।
+- কতদিন অসুস্থ।
+- বর্তমান চিকিৎসা।
+- পরবর্তী ওষুধের সময়।
+- চিকিৎসার Status।
+
+১৫. Disease Record
+
+নতুন রোগের রেকর্ড তৈরি করতে (+) বাটন থাকবে।
+
+Form-এ থাকবে:
+
+- পশু নির্বাচন।
+- রোগের নাম।
+- রোগের লক্ষণ।
+- অসুস্থ হওয়ার তারিখ।
+- অসুস্থ হওয়ার সময়।
+- শরীরের তাপমাত্রা।
+- খাদ্য গ্রহণের পরিমাণ।
+- পানি গ্রহণের পরিমাণ।
+- আচরণ।
+- রোগের তীব্রতা।
+- ছবি।
+- ভিডিও।
+- পরীক্ষার রিপোর্ট।
+- পশুচিকিৎসকের নাম।
+- চিকিৎসকের ফোন।
+- চিকিৎসার বিস্তারিত।
+- Follow-up Date।
+- নোট।
+
+Severity নির্বাচন করা যাবে:
+
+- Mild।
+- Moderate।
+- Severe।
+- Emergency।
+
+একই পশুর একাধিক রোগের রেকর্ড থাকতে পারবে।
+
+প্রতিটি রোগের আলাদা Treatment Case ID থাকবে।
+
+১৬. Medicine & Treatment Management
+
+প্রতিটি চিকিৎসার অধীনে একাধিক ওষুধ যোগ করা যাবে।
+
+ওষুধের Form:
+
+- ওষুধের নাম।
+- ওষুধের ছবি।
+- কোম্পানি।
+- ব্যাচ নম্বর।
+- চিকিৎসকের নির্দেশিত ডোজ।
+- ডোজের একক।
+- দিনে কতবার।
+- দেওয়ার নির্দিষ্ট সময়।
+- কতদিন দিতে হবে।
+- শুরু ও শেষের তারিখ।
+- ওষুধের দাম।
+- ব্যবহৃত পরিমাণ।
+- পার্শ্বপ্রতিক্রিয়া।
+- Withdrawal Period।
+- চিকিৎসকের নির্দেশনা।
+
+Medicine Schedule UI
+
+প্রতিদিনের ওষুধের তালিকা থাকবে।
+
+প্রতিটি নির্ধারিত ডোজের পাশে:
+
+- Given।
+- Pending।
+- Missed।
+- View Details।
+
+ওষুধ দেওয়ার সময় Notification আসবে।
+
+Given নির্বাচন করলে বাস্তবে দেওয়া ডোজের নতুন রেকর্ড তৈরি হবে।
+
+Inventory-তে পর্যাপ্ত ও মেয়াদোত্তীর্ণ নয় এমন স্টক থাকলে ব্যবহৃত পরিমাণ কমবে।
+
+ওষুধের ব্যবহারের খরচ সংশ্লিষ্ট পশুর ব্যয়ে বরাদ্দ হবে।
+
+আগে ক্রয়ের সময় যে খরচ Finance-এ যুক্ত হয়েছে, সেটি আবার মোট খামারের ব্যয় হিসেবে গণনা করা যাবে না।
+
+১৭. Recovery Tracking
+
+অসুস্থ পশুর Profile-এ Mark as Recovered Button থাকবে।
+
+এটি ব্যবহার করে বিদ্যমান রোগের অবস্থা পরিবর্তন করতে PIN যাচাই প্রয়োজন হবে।
+
+সুস্থ হওয়ার তথ্য:
+
+- সুস্থ হওয়ার তারিখ।
+- চিকিৎসার ফলাফল।
+- সুস্থ হওয়ার পর ওজন।
+- অতিরিক্ত নোট।
+
+অ্যাপ স্বয়ংক্রিয়ভাবে হিসাব করবে:
+
+- কতদিন অসুস্থ ছিল।
+- কতদিন চিকিৎসা চলেছে।
+- কতদিনে সুস্থ হয়েছে।
+- মোট ওষুধ ব্যবহার।
+- মোট চিকিৎসা খরচ।
+- চিকিৎসার আগে ও পরের ওজনের পার্থক্য।
+
+পুরোনো রোগের রেকর্ড Health History-তে থাকবে।
+
+১৮. Vaccination & Deworming
+
+প্রতিটি পশুর টিকা ও কৃমিনাশকের আলাদা Timeline থাকবে।
+
+টিকার Form:
+
+- টিকার নাম।
+- টিকার ছবি।
+- পশুর ID।
+- টিকা দেওয়ার তারিখ।
+- পরবর্তী টিকার তারিখ।
+- ব্যাচ নম্বর।
+- মেয়াদ।
+- খরচ।
+- টিকা প্রদানকারীর নাম।
+
+কৃমিনাশকের Form:
+
+- ওষুধের নাম।
+- চিকিৎসকের নির্দেশিত ডোজ।
+- পশুর ওজন।
+- দেওয়ার তারিখ।
+- পরবর্তী তারিখ।
+- খরচ।
+
+প্রজাতিভিত্তিক পরিবর্তনযোগ্য Schedule থাকবে।
+
+Calendar View-তে আগামী টিকা ও কৃমিনাশকের তারিখ দেখাবে।
+
+১৯. Quarantine Management
+
+অসুস্থ বা নতুন পশুর জন্য আলাদা Quarantine List থাকবে।
+
+তথ্য:
+
+- পশুর ID।
+- কোয়ারেন্টাইনের কারণ।
+- শুরুর তারিখ।
+- আলাদা ঘর।
+- দৈনিক পর্যবেক্ষণ।
+- খাদ্য ও পানি গ্রহণ।
+- স্বাস্থ্য অবস্থা।
+- সম্ভাব্য শেষের তারিখ।
+
+কোয়ারেন্টাইন শেষ করার সময় অনুমোদিত ব্যবহারকারী PIN দিয়ে Status পরিবর্তন করতে পারবে।
+
+২০. AI Health Assistant
+
+Health Page ও প্রতিটি পশুর Profile-এ Ask AI Button থাকবে।
+
+চাপ দিলে AI Chat খুলবে।
+
+ব্যবহারকারী পারবে:
+
+- পশুর ছবি তুলতে।
+- গ্যালারি থেকে ছবি দিতে।
+- লক্ষণ লিখতে।
+- ভয়েসে লক্ষণ বলতে।
+- পুরোনো চিকিৎসার তথ্য নির্বাচন করতে।
+- Gemini অথবা Grok নির্বাচন করতে।
+
+AI উত্তর কয়েকটি Section-এ দেখাবে:
+
+- লক্ষণের সারাংশ।
+- সম্ভাব্য স্বাস্থ্য সমস্যা।
+- ঝুঁকির মাত্রা।
+- কী পর্যবেক্ষণ করতে হবে।
+- সাধারণ পরিচর্যার পরামর্শ।
+- কখন জরুরি পশুচিকিৎসক প্রয়োজন।
+- চিকিৎসককে কী তথ্য জানাতে হবে।
+
+Save to Health Record বাটন থাকবে।
+
+AI নিশ্চিত রোগ নির্ণয় করবে না। অনুমোদনহীন ওষুধের ডোজ বা নিশ্চিত চিকিৎসার নির্দেশ দেবে না।
+
+---
+
+PART D — BREEDING, GROWTH & PRODUCTION
+
+২১. Breeding & Pregnancy Management
+
+Breeding Dashboard-এ থাকবে:
+
+- প্রজননযোগ্য পশু।
+- গর্ভবতী পশু।
+- আসন্ন প্রসব।
+- সফল প্রজনন।
+- ব্যর্থ প্রজনন।
+- নতুন বাচ্চা।
+
+নতুন প্রজনন রেকর্ডে:
+
+- স্ত্রী পশুর ID।
+- পুরুষ পশুর ID।
+- প্রজননের তারিখ।
+- প্রজননের পদ্ধতি।
+- Heat Cycle।
+- Pregnancy Check।
+- খরচ।
+- ফলাফল।
+
+প্রজাতি অনুযায়ী পরিবর্তনযোগ্য Gestation Period থেকে সম্ভাব্য প্রসবের তারিখ হিসাব করবে।
+
+Pregnancy Card
+
+- পশুর ছবি।
+- নাম।
+- গর্ভাবস্থার বর্তমান দিন।
+- কতদিন বাকি।
+- সম্ভাব্য প্রসবের তারিখ।
+- Progress Bar।
+- স্বাস্থ্য অবস্থা।
+
+প্রসবের সম্ভাব্য তারিখের আগে Reminder আসবে।
+
+২২. Birth Management
+
+বাচ্চা জন্মের সময় রেকর্ড করা যাবে:
+
+- মা।
+- বাবা।
+- জন্মের তারিখ।
+- বাচ্চার সংখ্যা।
+- পুরুষ বাচ্চা।
+- স্ত্রী বাচ্চা।
+- জীবিত বাচ্চা।
+- মৃত বাচ্চা।
+- প্রতিটি বাচ্চার ওজন।
+- প্রসবের সমস্যা।
+- ছবি।
+
+Create Baby Profiles Button থাকবে।
+
+চাপ দিলে প্রতিটি জীবিত বাচ্চার আলাদা Animal Profile তৈরি হবে।
+
+প্রতিটি বাচ্চা নতুন Unique ID ও QR Code পাবে।
+
+বাবা-মায়ের সঙ্গে Family Relationship স্বয়ংক্রিয়ভাবে যুক্ত হবে।
+
+২৩. Family Tree & Genetics
+
+প্রতিটি পশুর Family Tree Diagram থাকবে।
+
+দেখাবে:
+
+- বাবা।
+- মা।
+- দাদা।
+- দাদি।
+- নানা।
+- নানি।
+- বাচ্চা।
+- অন্যান্য পরিচিত বংশধর।
+
+Tree-এর কোনো পশুর Card-এ চাপ দিলে তার Profile খুলবে।
+
+প্রজননের আগে পরিচিত পারিবারিক সম্পর্ক যাচাই করে Inbreeding Risk Alert দেখাবে।
+
+পর্যাপ্ত তথ্য না থাকলে Unknown Risk দেখাবে।
+
+২৪. Growth & Weight Management
+
+Weight Page-এ থাকবে:
+
+- বর্তমান ওজন।
+- জন্মের ওজন।
+- আগের ওজন।
+- মোট ওজন বৃদ্ধি।
+- দৈনিক গড় ওজন বৃদ্ধি।
+- Target Weight।
+
+(+) বাটন দিয়ে নতুন ওজন যোগ করা যাবে।
+
+Form:
+
+- পশু।
+- ওজন।
+- তারিখ।
+- খাদ্যের পরিমাণ।
+- শারীরিক অবস্থা।
+- নোট।
+
+Calculation
+
+Average Daily Gain = ওজনের পার্থক্য ÷ মধ্যবর্তী দিনের সংখ্যা।
+
+প্রতি কেজি ওজন বৃদ্ধির খরচ = সংশ্লিষ্ট সময়ের বরাদ্দকৃত খরচ ÷ ওজন বৃদ্ধি।
+
+শূন্য বা ঋণাত্মক ওজন বৃদ্ধির ক্ষেত্রে বিভ্রান্তিকর ফলাফল দেখাবে না।
+
+UI
+
+- Interactive Weight Line Chart।
+- Weekly Growth।
+- Monthly Growth।
+- Target Progress Bar।
+- Animal Comparison Chart।
+- ভবিষ্যৎ ওজনের আনুমানিক হিসাব।
+- ওজন মাপার Reminder।
+
+২৫. Dairy Management
+
+প্রতিটি দুধ উৎপাদনকারী পশুর আলাদা Milk Profile থাকবে।
+
+দৈনিক রেকর্ড:
+
+- সকালবেলার দুধ।
+- দুপুরের দুধ।
+- বিকেলের দুধ।
+- বাচ্চার জন্য ব্যবহৃত দুধ।
+- পরিবারের জন্য ব্যবহৃত দুধ।
+- বিক্রি করা দুধ।
+- নষ্ট দুধ।
+- প্রতি লিটারের মূল্য।
+
+অ্যাপ হিসাব করবে:
+
+- দৈনিক মোট দুধ।
+- বিক্রির জন্য অবশিষ্ট দুধ।
+- মোট আয়।
+- প্রতি লিটার উৎপাদন খরচ।
+- মাসিক উৎপাদন।
+- বার্ষিক উৎপাদন।
+
+UI-তে থাকবে:
+
+- Daily Production Card।
+- Milk Production Line Chart।
+- Animal Comparison।
+- Lactation History।
+- Buyer List।
+- Due Payment।
+
+দুধ বিক্রির রেকর্ড Finance-এর সঙ্গে সংযুক্ত থাকবে।
+
+---
+
+PART E — FEED & FODDER MANAGEMENT
+
+২৬. Feed Library
+
+ব্যবহারকারী নিজের খাদ্যের তালিকা তৈরি করতে পারবে।
+
+যেমন:
+
+- পাকচং ঘাস।
+- নেপিয়ার ঘাস।
+- খড়।
+- সাইলেজ।
+- ভুট্টা।
+- গমের ভুসি।
+- চালের কুঁড়া।
+- সয়াবিন মিল।
+- সরিষার খৈল।
+- দানাদার খাদ্য।
+- মিনারেল।
+- ভিটামিন।
+
+প্রতিটি খাদ্যের Profile-এ থাকবে:
+
+- নাম।
+- ছবি।
+- মূল্য প্রতি কেজি।
+- Dry Matter।
+- Protein Percentage।
+- Energy Value।
+- Fiber Percentage।
+- বর্তমান স্টক।
+- সরবরাহকারী।
+
+২৭. Daily Feeding Plan
+
+প্রতিটি পশু বা ব্যাচের জন্য আলাদা খাদ্য পরিকল্পনা তৈরি করা যাবে।
+
+সকাল, দুপুর ও রাতের জন্য খাবার নির্বাচন করা যাবে।
+
+প্রতিটি খাবারের:
+
+- নাম।
+- পরিমাণ।
+- একক।
+- প্রতি কেজি মূল্য।
+- মোট খরচ।
+
+স্বয়ংক্রিয় হিসাব:
+
+- দৈনিক মোট খাদ্য।
+- দৈনিক মোট খরচ।
+- মাসিক খাদ্য চাহিদা।
+- মাসিক খরচ।
+- বার্ষিক খরচ।
+
+পরিকল্পিত খাবার ও বাস্তবে দেওয়া খাবার আলাদা থাকবে।
+
+খাবার দেওয়ার রেকর্ড করলে Inventory থেকে ব্যবহৃত পরিমাণ কমবে।
+
+২৮. Feed Formula Calculator
+
+একটি Interactive Calculator থাকবে।
+
+ব্যবহারকারী বিভিন্ন খাদ্য উপাদান যোগ করতে পারবে।
+
+প্রতিটি উপাদানের পরিমাণ পরিবর্তন করলে:
+
+- মোট ওজন।
+- মোট খরচ।
+- প্রতি কেজি খরচ।
+- মোট Dry Matter।
+- Protein Percentage।
+- Energy Value।
+
+স্বয়ংক্রিয়ভাবে আপডেট হবে।
+
+Dry Matter Basis এবং As-Fed Basis আলাদাভাবে দেখাতে হবে।
+
+Formula Save করে পরবর্তীতে ব্যবহার করা যাবে।
+
+AI দিয়ে Formula বিশ্লেষণ করা যাবে।
+
+২৯. Feed Stock Management
+
+Feed Stock Page-এ থাকবে:
+
+- বর্তমান স্টক।
+- দৈনিক গড় ব্যবহার।
+- কতদিন চলবে।
+- Minimum Stock।
+- সম্ভাব্য স্টক শেষের তারিখ।
+
+Stock Days = ব্যবহারযোগ্য স্টক ÷ দৈনিক গড় ব্যবহার।
+
+স্টক কমে গেলে Card-এর রং কমলা বা লাল হবে।
+
+Notification আসবে।
+
+Purchase Feed Button দিয়ে নতুন খাদ্য কেনার রেকর্ড যোগ করা যাবে।
+
+৩০. Fodder Farm Management
+
+ঘাস চাষের জন্য আলাদা Dashboard থাকবে।
+
+উপরে দেখাবে:
+
+- মোট জমি।
+- মোট প্লট।
+- মোট ঘাস উৎপাদন।
+- আজকের ঘাসের প্রয়োজন।
+- বর্তমান ঘাসের মজুত।
+- কাটার জন্য প্রস্তুত প্লট।
+- মাসিক ঘাস উৎপাদন খরচ।
+
+Land Profile
+
+প্রতিটি জমির জন্য:
+
+- জমির নাম।
+- জমির পরিমাণ।
+- শতক/বিঘা/একর/হেক্টর।
+- নিজস্ব বা লিজ।
+- লিজ খরচ।
+- অবস্থান।
+- ছবি।
+- মাটির ধরন।
+
+Plot Management
+
+প্রতিটি জমিকে একাধিক Plot-এ ভাগ করা যাবে।
+
+প্রতিটি Plot-এর Card-এ থাকবে:
+
+- Plot Number।
+- জমির পরিমাণ।
+- ঘাসের জাত।
+- রোপণের তারিখ।
+- সর্বশেষ কাটার তারিখ।
+- পরবর্তী কাটার তারিখ।
+- বাকি দিন।
+- সম্ভাব্য উৎপাদন।
+
+Plot Map UI
+
+একটি Digital Plot Layout থাকবে।
+
+প্রতিটি Plot আলাদা রঙে দেখাবে:
+
+- নতুন রোপণ: হালকা সবুজ।
+- বৃদ্ধি পাচ্ছে: সবুজ।
+- কাটার সময় কাছাকাছি: হলুদ।
+- কাটার জন্য প্রস্তুত: গাঢ় সবুজ।
+- কাটা হয়েছে: ধূসর।
+
+Plot-এ চাপ দিলে বিস্তারিত Profile খুলবে।
+
+৩১. Grass Rotation System
+
+Default Rotation Period ৫০–৬০ দিন থাকবে।
+
+ব্যবহারকারী ঘাসের জাত ও পরিস্থিতি অনুযায়ী পরিবর্তন করতে পারবে।
+
+ঘাস কাটার রেকর্ড যোগ করলে:
+
+- নতুন Harvest Record তৈরি হবে।
+- পরবর্তী কাটার তারিখ হিসাব হবে।
+- ঘাসের স্টক বাড়বে।
+- Plot Status আপডেট হবে।
+
+Harvest Calendar-এ সব প্লটের কাটার তারিখ দেখাবে।
+
+৩২. Fodder Requirement Calculator
+
+ব্যবহারকারী Input দিতে পারবে:
+
+- পশুর সংখ্যা।
+- প্রতি পশুর দৈনিক ঘাসের প্রয়োজন।
+- প্রতি শতক জমির আনুমানিক উৎপাদন।
+- Rotation Days।
+- সম্ভাব্য অপচয়।
+
+অ্যাপ হিসাব করবে:
+
+- দৈনিক ঘাসের প্রয়োজন।
+- মাসিক ঘাসের প্রয়োজন।
+- বার্ষিক ঘাসের প্রয়োজন।
+- প্রয়োজনীয় জমি।
+- প্রয়োজনীয় Plot সংখ্যা।
+- উৎপাদন ঘাটতি।
+- অতিরিক্ত উৎপাদন।
+
+ফলাফল Card, Chart ও Table আকারে দেখাবে।
+
+৩৩. Irrigation & Fertilizer
+
+প্রতিটি Plot-এর জন্য:
+
+- সেচের তারিখ।
+- পানির পরিমাণ।
+- সেচের খরচ।
+- সারের নাম।
+- সারের পরিমাণ।
+- সারের মূল্য।
+- শ্রমিকের খরচ।
+- পরবর্তী সেচের তারিখ।
+- পরবর্তী সার দেওয়ার তারিখ।
+
+সংশ্লিষ্ট খরচ Fodder Cost ও Finance-এর সঙ্গে যুক্ত থাকবে।
+
+৩৪. Silage Management
+
+প্রতিটি সাইলেজ ব্যাচের আলাদা Profile থাকবে।
+
+তথ্য:
+
+- Batch ID।
+- তৈরির তারিখ।
+- উপাদান।
+- মোট ওজন।
+- তৈরির খরচ।
+- সংরক্ষণের স্থান।
+- খোলার সম্ভাব্য তারিখ।
+- মেয়াদ।
+- ব্যবহৃত পরিমাণ।
+- অবশিষ্ট পরিমাণ।
+- নষ্ট হওয়া পরিমাণ।
+
+UI-তে Stock Progress Bar থাকবে।
+
+প্রতি কেজি সাইলেজ উৎপাদন খরচ স্বয়ংক্রিয়ভাবে হিসাব হবে।
+
+---
+
+PART F — POULTRY, EGG & HATCHERY
+
+৩৫. Poultry Management
+
+Broiler, Layer, Sonali, দেশি মুরগি, হাঁস, কবুতর, কোয়েল ও অন্যান্য পাখি পরিচালনা করা যাবে।
+
+Individual Profile এবং Batch Profile দুটোই থাকবে।
+
+Batch Profile
+
+- স্থায়ী Batch ID।
+- QR Code।
+- ব্যাচের নাম।
+- প্রজাতি।
+- জাত।
+- বাচ্চার সংখ্যা।
+- বয়স।
+- ক্রয়ের তারিখ।
+- ক্রয়মূল্য।
+- শেড নম্বর।
+- জীবিত সংখ্যা।
+- মৃত সংখ্যা।
+- বিক্রি হওয়া সংখ্যা।
+- বর্তমান গড় ওজন।
+
+Daily Record
+
+- দৈনিক খাদ্য।
+- পানি।
+- ওজন।
+- অসুস্থ পাখি।
+- মৃত পাখি।
+- ওষুধ।
+- টিকা।
+- তাপমাত্রা।
+- আর্দ্রতা।
+- বিদ্যুৎ খরচ।
+- অন্যান্য খরচ।
+
+Automatic Calculations
+
+- Mortality Rate।
+- Survival Rate।
+- FCR।
+- Average Daily Gain।
+- প্রতি পাখির খরচ।
+- প্রতি কেজি মাংস উৎপাদন খরচ।
+- ব্যাচের মোট লাভ-লোকসান।
+
+FCR হিসাবের সময় সংশ্লিষ্ট সময়ের খাদ্য ব্যবহার এবং জীবন্ত ওজন বৃদ্ধির সঠিক রেকর্ড ব্যবহার করতে হবে।
+
+ব্যাচে থাকা Individual Profile-এর পাখিগুলো যেন Dashboard-এ দুইবার গণনা না হয়।
+
+৩৬. Egg Production
+
+প্রতিদিন ব্যাচভিত্তিক ডিমের রেকর্ড যোগ করা যাবে।
+
+- মোট ডিম।
+- ভালো ডিম।
+- ভাঙা ডিম।
+- নষ্ট ডিম।
+- বিক্রি করা ডিম।
+- অবশিষ্ট ডিম।
+- প্রতি ডিমের মূল্য।
+- ডিম উৎপাদনকারী পাখির সংখ্যা।
+
+অ্যাপ হিসাব করবে:
+
+- Egg Production Rate।
+- প্রতি ডিম উৎপাদন খরচ।
+- মোট বিক্রির আয়।
+- দৈনিক লাভ।
+- মাসিক উৎপাদন।
+
+UI-তে Egg Production Chart ও Stock Card থাকবে।
+
+৩৭. Hatchery Management
+
+প্রতিটি ইনকিউবেটরের Profile থাকবে।
+
+- ইনকিউবেটরের নাম।
+- ধারণক্ষমতা।
+- ডিমের প্রজাতি।
+- ডিম বসানোর তারিখ।
+- মোট ডিম।
+- Fertile Eggs।
+- Infertile Eggs।
+- ফোটা ডিম।
+- না ফোটা ডিম।
+- বাচ্চার সংখ্যা।
+- তাপমাত্রা।
+- আর্দ্রতা।
+- বিদ্যুৎ খরচ।
+
+প্রজাতি অনুযায়ী পরিবর্তনযোগ্য Incubation Period ব্যবহার করে সম্ভাব্য ডিম ফোটার তারিখ দেখাবে।
+
+Hatch Rate ও Fertile Egg Hatch Rate আলাদা হিসাব করবে।
+
+Progress Bar দিয়ে কতদিন বাকি দেখাবে।
+
+৩৮. Biosecurity
+
+- শেড পরিষ্কারের রেকর্ড।
+- জীবাণুনাশকের নাম।
+- জীবাণুনাশক ব্যবহারের তারিখ।
+- দর্শনার্থীর তথ্য।
+- নতুন পশুর কোয়ারেন্টাইন।
+- অসুস্থ পশু আলাদা রাখা।
+- মৃত পশু-পাখি অপসারণের রেকর্ড।
+- কর্মচারীর Biosecurity Checklist।
+
+Checklist পূরণ করলে নতুন Completion Record তৈরি হবে।
+
+---
+
+PART G — FINANCE, SALES & INVENTORY
+
+৩৯. Individual Animal Finance
+
+প্রতিটি পশুর আলাদা Income, Expense এবং Profit & Loss Page থাকবে।
+
+Income Page
+
+(+) দিয়ে যোগ করা যাবে:
+
+- দুধ বিক্রি।
+- ডিম বিক্রি।
+- বাচ্চা বিক্রি।
+- পশু বিক্রি।
+- প্রজনন সেবা।
+- অন্যান্য আয়।
+
+Expense Page
+
+(+) দিয়ে যোগ করা যাবে:
+
+- ক্রয়মূল্য।
+- খাদ্য।
+- ঘাস।
+- ওষুধ।
+- চিকিৎসা।
+- টিকা।
+- কৃমিনাশক।
+- প্রজনন।
+- পরিবহন।
+- শ্রমিকের বরাদ্দকৃত খরচ।
+- অন্যান্য খরচ।
+
+প্রতিটি রেকর্ডে:
+
+- তারিখ।
+- ক্যাটাগরি।
+- টাকার পরিমাণ।
+- বিবরণ।
+- রসিদের ছবি।
+- Payment Status।
+
+Profit & Loss UI
+
+- মোট আয়।
+- মোট ব্যয়।
+- মোট বিনিয়োগ।
+- বাস্তব লাভ-লোকসান।
+- বর্তমান আনুমানিক বাজারমূল্য।
+- সম্ভাব্য বিক্রয় লাভ।
+- প্রতিদিনের গড় খরচ।
+- মাসিক খরচ।
+- প্রতি কেজি ওজন বৃদ্ধির খরচ।
+
+বাস্তব আয় এবং ভবিষ্যৎ সম্ভাব্য আয় আলাদা দেখাবে।
+
+৪০. Main Finance & Accounting
+
+Finance Dashboard-এ থাকবে:
+
+- মোট আয়।
+- মোট ব্যয়।
+- নগদ টাকা।
+- ব্যাংকের টাকা।
+- Mobile Banking Balance।
+- মোট সম্পদ।
+- মোট দায়।
+- মোট ঋণ।
+- মোট পাওনা।
+- মোট লাভ-লোকসান।
+
+Transaction Form
+
+- Income/Expense।
+- ক্যাটাগরি।
+- টাকার পরিমাণ।
+- তারিখ।
+- খামার।
+- পশু বা ব্যাচ।
+- Payment Method।
+- ক্রেতা/সরবরাহকারী।
+- Paid/Unpaid/Partial।
+- রসিদের ছবি।
+- নোট।
+
+নিজস্ব Income ও Expense Category তৈরি করা যাবে।
+
+Accounting Rules
+
+পশু ক্রয় করলে সংশ্লিষ্ট ক্রয় রেকর্ড তৈরি হবে।
+
+পশু বিক্রি করলে Sale Record ও Income Entry সংযুক্ত হবে।
+
+খাদ্য কিনলে Inventory এবং আর্থিক হিসাব আপডেট হবে।
+
+ওষুধ ব্যবহার করলে পশুর চিকিৎসা খরচে বরাদ্দ হবে।
+
+বেতন দিলে Worker Salary এবং Finance সংযুক্ত হবে।
+
+একই লেনদেনের জন্য Linked Transaction ID ব্যবহার করবে।
+
+একই টাকা দুইবার খরচ হিসেবে গণনা করা যাবে না।
+
+Cash Flow, Inventory Valuation, Asset Cost এবং Profit & Loss-এর পার্থক্য বজায় রাখতে হবে।
+
+Finance Reports
+
+- Profit & Loss Statement।
+- Cash Flow Statement।
+- Asset & Liability Report।
+- Income Statement।
+- Expense Breakdown।
+- Animal-wise Profit।
+- Batch-wise Profit।
+- Farm-wise Profit।
+- ROI।
+- Budget vs Actual।
+- দৈনিক, মাসিক ও বার্ষিক রিপোর্ট।
+
+৪১. Sales & Market Management
+
+Sales Page-এ থাকবে:
+
+- বিক্রয়যোগ্য পশু।
+- বিক্রি হওয়া পশু।
+- মোট বিক্রি।
+- মোট বকেয়া।
+- বাজারদরের ইতিহাস।
+
+Sale Form
+
+- পশু বা ব্যাচ নির্বাচন।
+- বিক্রির তারিখ।
+- বিক্রির মূল্য।
+- বিক্রির সময় ওজন।
+- ক্রেতার নাম।
+- ফোন।
+- ঠিকানা।
+- পরিশোধিত টাকা।
+- বকেয়া টাকা।
+- Payment Method।
+- নোট।
+
+Sale Record Save করলে সংশ্লিষ্ট আয় তৈরি হবে এবং অনুমোদিত বিক্রয় প্রক্রিয়ায় পশুর Status Sold হবে।
+
+পুরোনো Profile মুছে যাবে না।
+
+Sales Advertisement
+
+পশু নির্বাচন করে স্বয়ংক্রিয় বিজ্ঞাপন তৈরি করা যাবে।
+
+বিজ্ঞাপনে:
+
+- পশুর ছবি।
+- নাম।
+- জাত।
+- বয়স।
+- ওজন।
+- মূল্য।
+- খামারের নাম।
+- অনুমোদিত যোগাযোগের তথ্য।
+
+Image, Text ও PDF হিসেবে Share করা যাবে।
+
+PDF Invoice
+
+স্বয়ংক্রিয় Invoice Number থাকবে।
+
+Invoice-এ খামারের লোগো, ক্রেতার তথ্য, পশুর ID, মূল্য, পরিশোধিত টাকা, বকেয়া ও স্বাক্ষরের জায়গা থাকবে।
+
+৪২. Buyers & Suppliers
+
+প্রতিটি ক্রেতা ও সরবরাহকারীর আলাদা Profile থাকবে।
+
+- নাম।
+- ফোন।
+- ঠিকানা।
+- প্রতিষ্ঠান।
+- ক্রয়-বিক্রয়ের ইতিহাস।
+- মোট লেনদেন।
+- মোট পাওনা।
+- মোট বকেয়া।
+- Payment History।
+- নোট।
+
+Profile থেকে সরাসরি নতুন লেনদেন যোগ করা যাবে।
+
+৪৩. Inventory Management
+
+আলাদা Inventory Category থাকবে:
+
+- খাদ্য।
+- ওষুধ।
+- টিকা।
+- চিকিৎসা সামগ্রী।
+- বীজ।
+- সার।
+- সাইলেজ।
+- যন্ত্রপাতি।
+- অন্যান্য উপকরণ।
+
+প্রতিটি Item-এর Card-এ:
+
+- ছবি।
+- নাম।
+- বর্তমান স্টক।
+- একক।
+- মূল্য।
+- মেয়াদ।
+- Stock Status।
+
+Item Profile
+
+- Barcode।
+- Batch Number।
+- ক্রয়ের তারিখ।
+- ক্রয়মূল্য।
+- পরিমাণ।
+- সরবরাহকারী।
+- সংরক্ষণের স্থান।
+- Minimum Stock।
+
+Stock Operations
+
+- Stock In।
+- Stock Out।
+- Stock Adjustment।
+- Damaged Stock।
+- Expired Stock।
+- Returned Stock।
+- Farm Transfer।
+
+প্রতিটি Stock Movement-এর ইতিহাস থাকবে।
+
+পর্যাপ্ত স্টক না থাকলে ব্যবহারকারীকে সতর্ক করবে।
+
+মেয়াদোত্তীর্ণ পণ্য ব্যবহারযোগ্য স্টক হিসেবে দেখাবে না।
+
+৪৪. Equipment Management
+
+- যন্ত্রপাতির নাম।
+- ছবি।
+- ক্রয়ের তারিখ।
+- ক্রয়মূল্য।
+- বর্তমান অবস্থা।
+- মেরামতের ইতিহাস।
+- মেরামতের খরচ।
+- সর্বশেষ সার্ভিস।
+- পরবর্তী সার্ভিস।
+- Service Reminder।
+
+---
+
+PART H — WORKERS & TASKS
+
+৪৫. Worker Management
+
+প্রতিটি কর্মচারীর আলাদা Profile থাকবে।
+
+- নাম।
+- ছবি।
+- ফোন।
+- ঠিকানা।
+- পদ।
+- দায়িত্ব।
+- যোগদানের তারিখ।
+- মাসিক বেতন।
+- কর্মরত খামার।
+- জরুরি যোগাযোগ।
+- Permission।
+
+Profile Tabs:
+
+- Overview।
+- Attendance।
+- Salary।
+- Tasks।
+- Performance।
+- History।
+
+৪৬. Attendance & Salary
+
+দৈনিক হাজিরা যোগ করা যাবে:
+
+- Present।
+- Absent।
+- Leave।
+- Half Day।
+- Overtime।
+
+Calendar-এ রঙের মাধ্যমে হাজিরা দেখাবে।
+
+Salary Page-এ:
+
+- মাসিক বেতন।
+- অগ্রিম।
+- বোনাস।
+- কর্তন।
+- পরিশোধিত টাকা।
+- বকেয়া।
+- পরিশোধের তারিখ।
+
+বেতন দেওয়ার নতুন রেকর্ড Finance-এর সঙ্গে সংযুক্ত হবে।
+
+৪৭. Task Management
+
+নতুন কাজ তৈরি করা যাবে:
+
+- কাজের নাম।
+- বিবরণ।
+- দায়িত্বপ্রাপ্ত কর্মচারী।
+- খামার।
+- পশু বা ব্যাচ।
+- তারিখ।
+- সময়।
+- Priority।
+- Repeat Schedule।
+
+UI-তে তিনটি Column অথবা Tab থাকবে:
+
+- Pending।
+- In Progress।
+- Completed।
+
+কাজ সম্পন্ন করার সময় ছবি ও নোট যোগ করা যাবে।
+
+নতুন Completion Event যোগ করার সুবিধা থাকবে।
+
+বিদ্যমান কাজের তথ্য সংশোধন বা ডিলিট করতে PIN লাগবে।
+
+---
+
+PART I — AI & SMART TOOLS
+
+৪৮. AI Farm Advisor
+
+অ্যাপের AI Assistant আধুনিক Chat Application-এর মতো হবে।
+
+Chat UI
+
+উপরে:
+
+- AI Provider Selector।
+- Gemini/Grok।
+- Model Selector।
+- New Chat।
+- Chat History।
+
+মাঝখানে:
+
+- User Message Bubble।
+- AI Response Bubble।
+- সুন্দর Markdown Formatting।
+- Table।
+- প্রয়োজনীয় Chart।
+- Copy Button।
+- Share Button।
+- Regenerate Button।
+
+নিচে:
+
+- Text Input।
+- Microphone।
+- Camera।
+- Image Attachment।
+- File Attachment।
+- Send Button।
+- Stop Generation।
+
+AI Capabilities
+
+- বাংলায় প্রশ্ন-উত্তর।
+- ইংরেজিতে প্রশ্ন-উত্তর।
+- ছবি বিশ্লেষণ।
+- স্বাস্থ্য তথ্য বিশ্লেষণ।
+- খাদ্য পরিকল্পনা।
+- ঘাস চাষের পরিকল্পনা।
+- আয়-ব্যয় বিশ্লেষণ।
+- পোলট্রি বিশ্লেষণ।
+- দুধ ও ডিম উৎপাদন বিশ্লেষণ।
+- ভবিষ্যৎ খরচের অনুমান।
+- খামার সম্প্রসারণ।
+- ঝুঁকি বিশ্লেষণ।
+- AI Report তৈরি।
+
+ব্যবহারকারী চাইলে নির্দিষ্ট পশু, ব্যাচ অথবা খামারের তথ্য AI-কে দিতে পারবে।
+
+তথ্য পাঠানোর আগে Preview এবং Consent দেখাবে।
+
+AI নিজে কোনো তথ্য Edit বা Delete করতে পারবে না।
+
+AI প্রস্তাবিত পরিবর্তনের জন্য ব্যবহারকারীর অনুমোদন এবং প্রয়োজন অনুযায়ী PIN লাগবে।
+
+৪৯. Farm Expansion Simulator
+
+খামার সম্প্রসারণের জন্য Interactive Calculator থাকবে।
+
+Input:
+
+- বর্তমান পশুর সংখ্যা।
+- নতুন পশুর সংখ্যা।
+- প্রতি পশুর ক্রয়মূল্য।
+- খাদ্যের পরিমাণ।
+- খাদ্যের মূল্য।
+- ঘাসের জমি।
+- জমির উৎপাদন।
+- ঘর নির্মাণ খরচ।
+- প্রতি পশুর প্রয়োজনীয় জায়গা।
+- শ্রমিকের সংখ্যা।
+- বেতন।
+- চিকিৎসার খরচ।
+- বিদ্যুৎ ও পানি।
+- সম্ভাব্য উৎপাদন।
+- বিক্রয়মূল্য।
+- সম্ভাব্য মৃত্যুহার।
+- অন্যান্য খরচ।
+
+Output:
+
+- মোট প্রাথমিক বিনিয়োগ।
+- দৈনিক খাদ্য প্রয়োজন।
+- প্রয়োজনীয় ঘাসের জমি।
+- প্রয়োজনীয় ঘরের জায়গা।
+- মাসিক পরিচালন খরচ।
+- সম্ভাব্য আয়।
+- সম্ভাব্য লাভ-লোকসান।
+- ৬ মাসের হিসাব।
+- ১২ মাসের হিসাব।
+- Break-even Point।
+- ROI।
+- বিনিয়োগ ফেরতের সম্ভাব্য সময়।
+
+Best Case, Normal Case এবং Worst Case তুলনা থাকবে।
+
+Input পরিবর্তন করলে Output সঙ্গে সঙ্গে পরিবর্তন হবে।
+
+ফলাফলকে নিশ্চিত ভবিষ্যৎ আয় হিসেবে দেখাবে না।
+
+৫০. Weather & Farm Planning
+
+Weather Card-এ দেখাবে:
+
+- বর্তমান তাপমাত্রা।
+- আর্দ্রতা।
+- বৃষ্টির সম্ভাবনা।
+- আগামী দিনের আবহাওয়া।
+- অতিরিক্ত গরমের সতর্কতা।
+- অতিরিক্ত ঠান্ডার সতর্কতা।
+
+খামারের অবস্থান ব্যবহার করে Weather Data দেখাবে।
+
+আবহাওয়ার ভিত্তিতে ঘাস কাটার পরিকল্পনা ও সেচের সাধারণ পরামর্শ দেওয়া যাবে।
+
+Open-Meteo অথবা OpenWeatherMap ব্যবহার করা যাবে।
+
+পুরোনো Weather Data হলে Last Updated Time দেখাবে।
+
+---
+
+PART J — REPORTS & NOTIFICATIONS
+
+৫১. Reports & Analytics
+
+Report Center-এ সুন্দর Category Grid থাকবে।
+
+- Complete Farm Report।
+- Individual Animal Report।
+- Health Report।
+- Treatment Cost Report।
+- Vaccination Report।
+- Breeding Report।
+- Family Tree Report।
+- Weight Report।
+- Feed Report।
+- Fodder Report।
+- Poultry Report।
+- Egg Report।
+- Dairy Report।
+- Finance Report।
+- Sales Report।
+- Inventory Report।
+- Worker Report।
+- Task Report।
+- AI Report।
+
+Report নির্বাচন করলে Filter Page খুলবে।
+
+Filter:
+
+- খামার।
+- প্রজাতি।
+- পশু।
+- ব্যাচ।
+- ক্যাটাগরি।
+- শুরুর তারিখ।
+- শেষের তারিখ।
+
+Generate Report বাটনে চাপ দিলে বাস্তব Database থেকে রিপোর্ট তৈরি হবে।
+
+Report Preview থাকবে।
+
+Export Options:
+
+- PDF।
+- Excel XLSX।
+- CSV।
+- JSON।
+- Print।
+- Share।
+
+PDF-এ বাংলা Font ঠিকভাবে Render করতে হবে।
+
+রিপোর্টে খামারের নাম, লোগো, তারিখ, টেবিল, চার্ট ও মোট হিসাব থাকবে।
+
+৫২. Digital Animal Health Passport
+
+প্রতিটি পশুর Profile থেকে Health Passport তৈরি করা যাবে।
+
+Passport-এর ডিজাইন একটি Professional Identity Card এবং Health Document-এর মতো হবে।
+
+থাকবে:
+
+- পশুর ছবি।
+- নাম।
+- Unique ID।
+- QR Code।
+- জাত।
+- বয়স।
+- লিঙ্গ।
+- ওজন।
+- স্বাস্থ্য অবস্থা।
+- টিকার ইতিহাস।
+- কৃমিনাশকের ইতিহাস।
+- চিকিৎসার ইতিহাস।
+- প্রজননের তথ্য।
+
+PDF, Image ও Print Format থাকবে।
+
+আর্থিক ও মালিকের ব্যক্তিগত তথ্য ডিফল্টভাবে গোপন থাকবে।
+
+৫৩. Smart Notification Center
+
+Notification Bell-এ চাপ দিলে সব Notification দেখাবে।
+
+Tabs:
+
+- All।
+- Today।
+- Upcoming।
+- Overdue।
+- Completed।
+
+Reminder Categories:
+
+- টিকা।
+- কৃমিনাশক।
+- ওষুধ।
+- চিকিৎসার Follow-up।
+- প্রজনন।
+- প্রসব।
+- ওজন।
+- খাদ্য স্টক।
+- ওষুধের স্টক।
+- ওষুধের মেয়াদ।
+- ঘাস কাটা।
+- সেচ।
+- সার।
+- ডিম ফোটা।
+- কর্মচারীর কাজ।
+- বেতন।
+- ঋণ।
+- বিল।
+- যন্ত্রপাতি সার্ভিস।
+- ব্যাকআপ।
+
+প্রতিটি Notification-এ থাকবে:
+
+- Title।
+- Description।
+- সময়।
+- Priority।
+- View Details।
+- Mark as Done।
+- Snooze।
+- Reschedule।
+
+ইন্টারনেট ছাড়াই Local Notification কাজ করবে।
+
+বিদ্যমান Reminder-এর সময় বা তথ্য পরিবর্তন করতে PIN লাগবে।
+
+---
+
+PART K — MANDATORY SECURITY PIN
+
+৫৪. Master Security PIN System
+
+এটি অ্যাপের সবচেয়ে গুরুত্বপূর্ণ নিরাপত্তা ফিচার।
+
+অ্যাপের কোনো বিদ্যমান তথ্য PIN ছাড়া Edit অথবা Delete করা যাবে না।
+
+নতুন তথ্য যোগ করতে PIN লাগবে না।
+
+তবে নতুন রেকর্ডের মাধ্যমে পুরোনো তথ্যকে গোপনে Overwrite, Delete বা অননুমোদিতভাবে পরিবর্তন করা যাবে না।
+
+নতুন বৈধ লেনদেনের ফলে Dashboard-এর মোট হিসাব, স্টক ব্যালান্স বা অন্যান্য Derived Value স্বয়ংক্রিয়ভাবে পরিবর্তিত হতে পারবে।
+
+PIN Protection প্রযোজ্য হবে
+
+- পশুর প্রোফাইল।
+- স্বাস্থ্য রেকর্ড।
+- চিকিৎসা।
+- ওষুধ।
+- টিকা।
+- আয়।
+- ব্যয়।
+- খাদ্য।
+- ওজন।
+- প্রজনন।
+- ঘাস চাষ।
+- পোলট্রি।
+- দুধ।
+- ডিম।
+- কর্মচারী।
+- স্টক।
+- বিক্রির তথ্য।
+- ছবি।
+- ভিডিও।
+- খামারের তথ্য।
+- গুরুত্বপূর্ণ Settings।
+- API Configuration পরিবর্তন।
+- Backup Restore।
+- Backup Delete।
+- Data Reset।
+- Share Permission পরিবর্তন।
+- Bulk Edit।
+- Bulk Delete।
+
+শুধু UI-তে PIN Dialog দেখালে হবে না। Database ও Repository Layer-এও অনুমোদন যাচাই করতে হবে।
+
+৫৫. First Time PIN Setup
+
+ব্যবহারকারী প্রথমবার Edit বা Delete করতে গেলে অ্যাপ যাচাই করবে PIN সেট করা আছে কি না।
+
+PIN সেট করা না থাকলে Create Security PIN Screen খুলবে।
+
+UI
+
+উপরে Shield Lock Icon।
+
+Title:
+
+Security PIN তৈরি করুন
+
+Description:
+
+আপনার খামারের তথ্য সুরক্ষিত রাখতে একটি PIN তৈরি করুন।
+
+Input Fields:
+
+- নতুন PIN।
+- একই PIN আবার দিন।
+
+PIN হবে ৪ অথবা ৬ সংখ্যার।
+
+Default ৬ সংখ্যার PIN।
+
+প্রতিটি Field-এ:
+
+- Numeric Keyboard।
+- Masked Input।
+- Show/Hide Eye Icon।
+
+দুইবার একই PIN দিলে:
+
+- সবুজ Border।
+- সবুজ Tick Mark।
+- PIN দুটি মিলেছে লেখা।
+- Save PIN Button সক্রিয় হবে।
+
+PIN না মিললে:
+
+- লাল Border।
+- লাল Cross Mark।
+- PIN দুটি মিলছে না লেখা।
+- Save PIN Button নিষ্ক্রিয় থাকবে।
+
+PIN সফলভাবে Save হলে Success Message দেখাবে।
+
+এরপর যে Edit বা Delete করতে চেয়েছিল তার জন্য PIN Verification খুলবে।
+
+৫৬. Edit Verification
+
+Edit Button-এ Lock Icon থাকবে।
+
+চাপ দিলে Verify Security PIN Dialog খুলবে।
+
+Dialog-এ:
+
+- কোন তথ্য Edit করতে যাচ্ছে।
+- পশুর নাম অথবা Record Name।
+- PIN Input।
+- Show/Hide Icon।
+- Cancel।
+- Verify & Continue।
+
+সম্পূর্ণ PIN সঠিক হলে:
+
+- সবুজ Tick Mark।
+- সঠিক PIN লেখা।
+- Continue Button সক্রিয় হবে।
+
+ভুল হলে:
+
+- লাল Cross Mark।
+- ভুল PIN, আবার চেষ্টা করুন লেখা।
+- Edit Form খুলবে না।
+
+সঠিক PIN যাচাইয়ের পর শুধু সংশ্লিষ্ট রেকর্ডের জন্য সীমিত সময়ের Edit Authorization তৈরি হবে।
+
+Save করার সময় সেই Authorization পুনরায় যাচাই করবে।
+
+৫৭. Delete Verification
+
+Delete Button-এ চাপ দিলে প্রথমে PIN চাইবে।
+
+PIN সঠিক হলে Confirmation Dialog খুলবে।
+
+Dialog-এ:
+
+- কোন রেকর্ড ডিলিট হবে।
+- সংশ্লিষ্ট তথ্যের সংখ্যা।
+- অন্য Module-এ কী প্রভাব পড়বে।
+- Cancel Button।
+- Confirm Delete Button।
+
+Confirm Delete না করা পর্যন্ত কোনো তথ্য মুছে যাবে না।
+
+সাধারণ Delete করলে Recycle Bin-এ যাবে।
+
+স্থায়ী Delete করতে আবার PIN লাগবে।
+
+৫৮. Change Security PIN
+
+Settings → Security & Privacy → Change PIN
+
+তিনটি Input Field থাকবে:
+
+১. বর্তমান PIN।
+
+২. নতুন PIN।
+
+৩. নতুন PIN আবার দিন।
+
+বর্তমান PIN সঠিক হলে সবুজ Tick দেখাবে।
+
+বর্তমান PIN ভুল হলে লাল Cross দেখাবে।
+
+নতুন PIN দুইবার একই হলে সবুজ Tick দেখাবে।
+
+নতুন PIN না মিললে লাল Cross দেখাবে।
+
+সব শর্ত পূরণ না হলে Change PIN Button সক্রিয় হবে না।
+
+PIN পরিবর্তনের পর পুরোনো PIN আর কাজ করবে না।
+
+৫৯. PIN Validation Rules
+
+অ্যাপের সব PIN Screen-এ একই Design ও Validation থাকবে।
+
+- সঠিক PIN: সবুজ Tick + সঠিক PIN লেখা।
+- ভুল PIN: লাল Cross + ভুল PIN লেখা।
+- PIN মিলেছে: সবুজ Tick।
+- PIN মেলেনি: লাল Cross।
+- অসম্পূর্ণ PIN: নিরপেক্ষ নির্দেশনা।
+
+সম্পূর্ণ PIN দেওয়ার পর যাচাই করবে।
+
+প্রতিটি সংখ্যা আলাদাভাবে সঠিক কি না প্রকাশ করবে না।
+
+সব PIN Screen-এ Show/Hide Option থাকবে।
+
+৬০. Advanced PIN Security
+
+- PIN Plain Text হিসেবে সংরক্ষণ করা যাবে না।
+- Salted Slow Cryptographic Hash ব্যবহার করতে হবে।
+- Android Keystore ব্যবহার করতে হবে।
+- PIN কোনো API-তে পাঠানো যাবে না।
+- PIN Backup-এ থাকবে না।
+- PIN Farm Copy-তে থাকবে না।
+- PIN Log-এ থাকবে না।
+- পাঁচবার ভুল PIN দিলে প্রথমে ৩০ সেকেন্ড Lockout।
+- পরবর্তী ভুলের ক্ষেত্রে অপেক্ষার সময় বাড়বে।
+- অ্যাপ বন্ধ করে খুললেও Lockout বাইপাস করা যাবে না।
+- কোনো Hidden Master PIN থাকবে না।
+- নিরাপদ PIN Recovery থাকবে।
+- আগে থেকে অনুমোদিত Recovery Method ছাড়া PIN Reset করা যাবে না।
+
+Fingerprint Lock ও Device Credential App Startup-এর জন্য ঐচ্ছিক থাকবে।
+
+Edit/Delete করার জন্য Master Security PIN বাধ্যতামূলক থাকবে।
+
+৬১. Audit Log
+
+প্রতিটি গুরুত্বপূর্ণ Action-এর ইতিহাস থাকবে।
+
+- কে তথ্য যোগ করেছে।
+- কে Edit করেছে।
+- কে Delete করেছে।
+- কখন করেছে।
+- কোন খামার।
+- কোন পশু।
+- কোন Record ID।
+- পুরোনো তথ্য।
+- নতুন তথ্য।
+- PIN Verification Result।
+- Share Permission পরিবর্তন।
+- মালিকানা পরিবর্তন।
+
+Audit Log-এ প্রকৃত PIN থাকবে না।
+
+সাধারণ Worker Audit Log পরিবর্তন বা ডিলিট করতে পারবে না।
+
+৬২. Recycle Bin
+
+ডিলিট করা তথ্যের তালিকা থাকবে।
+
+প্রতিটি Card-এ:
+
+- Record Name।
+- Record Type।
+- Delete Date।
+- Deleted By।
+- Restore Button।
+- Permanently Delete Button।
+
+Restore ও Permanent Delete করার জন্য PIN লাগবে।
+
+---
+
+PART L — SHARING & MULTI-FARM
+
+৬৩. Farm Sharing & Collaboration
+
+Share Page-এ থাকবে:
+
+- Invite User।
+- Share Farm।
+- Share Animal।
+- Independent Copy।
+- Live Sync।
+- Manage Access।
+- Share History।
+
+Permission Levels
+
+View Only:
+
+শুধু অনুমোদিত তথ্য দেখতে পারবে।
+
+Add Only:
+
+শুধু নতুন অনুমোদিত তথ্য যোগ করতে পারবে।
+
+View + Add:
+
+তথ্য দেখতে এবং নতুন তথ্য যোগ করতে পারবে।
+
+Edit Access:
+
+অনুমোদিত তথ্য সম্পাদনা করতে পারবে। PIN ও নিজস্ব পরিচয় যাচাই প্রয়োজন হবে।
+
+Full Access:
+
+মালিকানা এবং সংরক্ষিত প্রশাসনিক ক্ষমতা ছাড়া অনুমোদিত খামার পরিচালনা করতে পারবে।
+
+Selective Permission
+
+মালিক নির্ধারণ করতে পারবে:
+
+- কোন খামার।
+- কোন পশু।
+- কোন ব্যাচ।
+- কোন Module।
+- Finance দেখতে পারবে কি না।
+- স্বাস্থ্য তথ্য দেখতে পারবে কি না।
+- কর্মচারীর তথ্য দেখতে পারবে কি না।
+- কতদিন Access থাকবে।
+
+Invite Options
+
+- QR Invite।
+- Invite Link।
+- Expiring Link।
+- One-Time Invite।
+- PIN Protected Invite।
+- Access Revoke।
+
+Online Sharing-এর জন্য নিরাপদ Authentication ও Server-side Authorization বাধ্যতামূলক।
+
+মূল মালিকের Master PIN অন্য ব্যবহারকারীকে জানাতে হবে না। অনুমোদিত সহযোগীর নিজস্ব নিরাপদ পরিচয় ও Action PIN ব্যবহার করবে।
+
+৬৪. Independent Editable Farm Copy
+
+ব্যবহারকারী নিজের খামারের সম্পাদনাযোগ্য কপি তৈরি করতে পারবে।
+
+Copy তৈরির আগে Checkbox দিয়ে নির্বাচন করবে:
+
+- সম্পূর্ণ খামার।
+- শুধু পশু।
+- শুধু স্বাস্থ্য তথ্য।
+- শুধু খাদ্য।
+- শুধু ঘাস চাষ।
+- শুধু Finance।
+- শুধু Inventory।
+- শুধু Settings।
+- নির্বাচিত তারিখের তথ্য।
+
+Export করলে একটি Importable Farm Package তৈরি হবে।
+
+গ্রহণকারী নিজের অ্যাপে Import করতে পারবে।
+
+Import করার সময়:
+
+- নতুন Farm ID তৈরি হবে।
+- নতুন Animal ID তৈরি হবে।
+- নতুন QR Code তৈরি হবে।
+- সংশ্লিষ্ট Record Relationship বজায় থাকবে।
+
+কপি পরিবর্তন করলে মূল খামার পরিবর্তন হবে না।
+
+মূল ও কপি আলাদাভাবে চিহ্নিত থাকবে।
+
+API Key, PIN, Password ও Token কপি হবে না।
+
+Independent Copy পাঠানোর পরে দূর থেকে প্রত্যাহার করা যাবে না।
+
+৬৫. Live Sync Farm Copy
+
+Live Sync-এর মাধ্যমে একাধিক অনুমোদিত ডিভাইসে একই খামার পরিচালনা করা যাবে।
+
+UI-তে:
+
+- Sync Status।
+- Last Sync Time।
+- Connected Devices।
+- Pending Changes।
+- Sync Now।
+- Auto Sync Toggle।
+
+ইন্টারনেট না থাকলে পরিবর্তন Offline Queue-তে থাকবে।
+
+ইন্টারনেট ফিরে এলে নিরাপদ Sync হবে।
+
+একই রেকর্ড দুই ডিভাইসে পরিবর্তন হলে Conflict Resolution Screen দেখাবে।
+
+অনুমতি বাতিল হলে পরবর্তী সার্ভার Access বন্ধ হবে।
+
+৬৬. Individual Animal Sharing
+
+পশুর Profile থেকে Share Button চাপলে Share Preview খুলবে।
+
+Checkbox দিয়ে নির্বাচন করা যাবে:
+
+- ছবি।
+- নাম।
+- ID।
+- QR Code।
+- জাত।
+- বয়স।
+- ওজন।
+- স্বাস্থ্য।
+- টিকা।
+- প্রজনন।
+- বিক্রির তথ্য।
+- Health Passport।
+
+Share Format:
+
+- Text।
+- Image।
+- PDF।
+- QR Card।
+- অনুমোদিত Online Profile Link।
+
+Android Share Menu দিয়ে WhatsApp, Messenger, Bluetooth ও Quick Share-এ পাঠানো যাবে।
+
+৬৭. Farm Templates
+
+ব্যবহারকারী খামারের কাঠামো Template হিসেবে Save করতে পারবে।
+
+- Species Setup।
+- Feed Formula।
+- Vaccination Schedule।
+- Fodder Rotation।
+- Expense Categories।
+- Task Templates।
+- Dashboard Settings।
+
+Template Import করে নতুন খামার তৈরি করা যাবে।
+
+নিরাপদ Backend থাকলে Online Template Marketplace থাকবে।
+
+Marketplace-এ ব্যক্তিগত পশুর রেকর্ড, কর্মচারীর তথ্য, PIN, API Key বা আর্থিক তথ্য প্রকাশ করা যাবে না।
+
+৬৮. Ownership Transfer
+
+খামারের মালিক অন্য যাচাইকৃত ব্যবহারকারীকে মালিকানা দিতে পারবে।
+
+প্রয়োজন:
+
+- বর্তমান মালিকের Authentication।
+- Master PIN।
+- নতুন মালিকের পরিচয়।
+- নতুন মালিকের Acceptance।
+- Transfer Preview।
+- Final Confirmation।
+- Audit Log।
+
+একটি খামারের একজন মূল মালিক থাকবে।
+
+৬৯. Multi-Farm Management
+
+একই অ্যাপ থেকে একাধিক খামার তৈরি করা যাবে।
+
+প্রতিটি খামারের আলাদা:
+
+- নাম।
+- লোগো।
+- ঠিকানা।
+- পশু-পাখি।
+- কর্মচারী।
+- আয়-ব্যয়।
+- খাদ্য।
+- ওষুধ।
+- স্টক।
+- ঘাসের জমি।
+- রিপোর্ট।
+- ব্যাকআপ।
+- Sharing Permission।
+
+Top App Bar-এর Farm Selector দিয়ে খামার পরিবর্তন করা যাবে।
+
+All Farms Mode-এ সব খামারের সম্মিলিত Dashboard দেখাবে।
+
+পশু এক খামার থেকে অন্য খামারে Transfer করলে তার স্থায়ী Animal ID ও QR Code অপরিবর্তিত থাকবে।
+
+---
+
+PART M — BACKUP & DATA MANAGEMENT
+
+৭০. Backup & Restore
+
+Backup Page-এ থাকবে:
+
+- Create Backup।
+- Restore Backup।
+- Local Backup।
+- Google Drive Backup।
+- Firebase Cloud Backup।
+- Auto Backup।
+- Backup History।
+
+Backup Settings:
+
+- Daily।
+- Weekly।
+- Monthly।
+- Backup Time।
+- Wi-Fi Only।
+- Include Photos।
+- Include Videos।
+- Backup Retention।
+
+Backup File-এ থাকবে প্রয়োজনীয় Database ও Media।
+
+গোপন PIN, API Key এবং Authentication Token থাকবে না।
+
+Portable Encrypted Backup-এর জন্য নিরাপদ Backup Password বা Key Recovery ব্যবস্থা থাকবে, যাতে নতুন ফোনেও অনুমোদিত Restore করা যায়।
+
+Restore UI
+
+Backup নির্বাচন করলে দেখাবে:
+
+- খামারের নাম।
+- ব্যাকআপের তারিখ।
+- মোট রেকর্ড।
+- ফাইলের আকার।
+- Database Version।
+- কোন তথ্য প্রতিস্থাপিত হবে।
+
+Restore Options:
+
+- Replace Existing Data।
+- Merge Data।
+- Restore as New Farm।
+
+Restore করার আগে PIN এবং Confirmation লাগবে।
+
+Restore ব্যর্থ হলে বর্তমান তথ্য নষ্ট হবে না।
+
+---
+
+PART N — SETTINGS & API INTEGRATION
+
+৭১. Complete Settings UI
+
+Settings Page-কে আলাদা Category Card-এ ভাগ করবে।
+
+General
+
+- Farm Profile।
+- Owner Information।
+- Language।
+- Currency।
+- Date Format।
+- Time Zone।
+- Measurement Units।
+- Theme।
+- Font Size।
+
+Farm Configuration
+
+- Species Management।
+- Breed Management।
+- Feed Categories।
+- Income Categories।
+- Expense Categories।
+- Vaccination Schedule।
+- Gestation Period।
+- Fodder Rotation।
+- Inventory Categories।
+- Task Templates।
+
+AI Settings
+
+- AI Enable/Disable।
+- Default AI Provider।
+- AI Model।
+- AI Language।
+- AI Usage Limit।
+- AI Data Permission।
+- Chat History।
+
+API & Integrations
+
+- Gemini AI।
+- Grok AI।
+- Firebase।
+- Google Drive।
+- Google Maps।
+- Weather API।
+- Voice Integration।
+- Custom AI Provider।
+
+Security
+
+- Create PIN।
+- Change PIN।
+- Forgot PIN।
+- Fingerprint।
+- App Lock।
+- Auto Lock।
+- Audit Log।
+- Recycle Bin।
+- User Roles।
+- Permissions।
+
+Backup & Sync
+
+- Local Backup।
+- Cloud Backup।
+- Auto Backup।
+- Auto Sync।
+- Restore।
+- Backup History।
+
+About
+
+- App Version।
+- Build Number।
+- Database Version।
+- User Guide।
+- Privacy Policy।
+- Diagnostics।
+
+৭২. API & Integration Settings Design
+
+আমি নিজে অ্যাপের Settings-এ ঢুকে প্রয়োজনীয় API Key দিতে চাই।
+
+আমাকে Source Code, Android Studio বা GitHub-এর কোড পরিবর্তন করতে হবে না, যেখানে Runtime Configuration প্রযুক্তিগতভাবে সমর্থিত।
+
+প্রতিটি API Provider-এর আলাদা Card থাকবে।
+
+Card-এ:
+
+- Provider Logo।
+- Provider Name।
+- Description।
+- Connection Status।
+- Enable/Disable Switch।
+- API Key Input।
+- Show/Hide Icon।
+- Save Button।
+- Test Connection।
+- Remove Key।
+- Reset Configuration।
+- Last Tested Time।
+- Get API Key Link।
+
+Connection Status
+
+- Not Configured।
+- Configured।
+- Testing।
+- Connected।
+- Invalid API Key।
+- Network Error।
+- Rate Limit।
+- Permission Denied।
+- Billing Required।
+
+বাস্তব API Request সফল হলেই Connected দেখাবে।
+
+শুধু API Key Save করলে Connected দেখানো যাবে না।
+
+৭৩. Gemini API Settings
+
+Settings → API & Integrations → Gemini AI
+
+Fields:
+
+- Gemini API Key।
+- Model Selector।
+- Custom Model ID।
+- Temperature।
+- Maximum Output Tokens।
+- Request Timeout।
+- Enable Image Analysis।
+- Enable Farm Data Analysis।
+
+Buttons:
+
+- Save API Key।
+- Test Connection।
+- Refresh Models।
+- Remove API Key।
+
+API Key পাওয়ার Website:
+
+https://aistudio.google.com/apikey
+
+Gemini API Key না দিলে Gemini বন্ধ থাকবে, কিন্তু অ্যাপের অন্য ফিচার চলবে।
+
+৭৪. Grok/xAI API Settings
+
+Settings → API & Integrations → Grok AI
+
+Fields:
+
+- xAI API Key।
+- Model Selector।
+- Custom Model ID।
+- Temperature।
+- Maximum Output Tokens।
+- Request Timeout।
+- Image Analysis Toggle।
+
+API Base URL:
+
+https://api.x.ai/v1
+
+API Key Website:
+
+https://console.x.ai/
+
+Buttons:
+
+- Save।
+- Test Connection।
+- Refresh Models।
+- Remove।
+
+Gemini এবং Grok দুটো API Key একসঙ্গে Save করা যাবে।
+
+Default Provider নির্বাচন করা যাবে।
+
+একটি Provider কাজ না করলে ব্যবহারকারীর অনুমোদিত Fallback Configuration অনুযায়ী অন্য Provider ব্যবহার করা যাবে।
+
+৭৫. Firebase Cloud Settings
+
+Settings → API & Integrations → Firebase
+
+Fields:
+
+- Firebase API Key।
+- Project ID।
+- App ID।
+- Project Number।
+- Messaging Sender ID।
+- Storage Bucket।
+- Firestore Database ID।
+- Auth Domain।
+- Database URL।
+
+অতিরিক্ত অপশন:
+
+- Import google-services.json।
+- Manual Configuration।
+- Test Connection।
+- Enable Firestore।
+- Enable Authentication।
+- Enable Cloud Storage।
+- Enable Cloud Sync।
+- Enable Cloud Backup।
+
+Website:
+
+https://console.firebase.google.com/
+
+যেখানে সমর্থিত সেখানে FirebaseOptions দিয়ে Runtime Configuration করবে।
+
+অনলাইন Sync ও Sharing-এর জন্য ঐচ্ছিক Authentication থাকবে।
+
+অফলাইন ব্যবহার করতে Login লাগবে না।
+
+Firebase Security Rules অবশ্যই কার্যকর করতে হবে।
+
+Firebase Admin Private Key অথবা Service Account Credential Android অ্যাপে চাইবে না।
+
+যেসব Firebase সুবিধার জন্য Build-time Configuration, SHA Fingerprint বা Console Setup প্রয়োজন, সেগুলো স্পষ্ট Setup Guide-এ দেখাবে।
+
+৭৬. Google Drive Backup Settings
+
+Settings → API & Integrations → Google Drive
+
+- Connect Google Account।
+- প্রয়োজনীয় OAuth Configuration।
+- Select Backup Folder।
+- Test Connection।
+- Upload Backup।
+- Restore Backup।
+- Auto Backup।
+- Disconnect।
+
+Google Drive-এর জন্য নিরাপদ OAuth Authorization ব্যবহার করবে।
+
+ব্যবহারকারীর Google Password অ্যাপের Input Field-এ নেওয়া যাবে না।
+
+শুধু API Key দিয়ে ব্যক্তিগত Drive Access সম্ভব বলে দেখাবে না।
+
+৭৭. Google Maps Settings
+
+Settings → API & Integrations → Maps
+
+Fields:
+
+- Maps API Key।
+- Enable Map।
+- Map Type।
+- Satellite View।
+- Test Connection।
+
+সুবিধা:
+
+- খামারের অবস্থান।
+- জমির অবস্থান।
+- জমির সীমানা আঁকা।
+- Plot Mapping।
+- আনুমানিক জমির আয়তন।
+
+Website:
+
+https://console.cloud.google.com/
+
+Maps SDK-এর জন্য Build-time Key Configuration প্রয়োজন হলে তা Setup Guide-এ জানাবে।
+
+API Key না থাকলেও Offline Plot Layout কাজ করবে।
+
+৭৮. Weather API Settings
+
+Provider:
+
+- Open-Meteo।
+- OpenWeatherMap।
+
+Fields:
+
+- API Key, প্রয়োজন হলে।
+- Location।
+- Update Frequency।
+- Temperature Unit।
+- Test Connection।
+
+OpenWeatherMap Website:
+
+https://openweathermap.org/api
+
+Open-Meteo Website:
+
+https://open-meteo.com/
+
+ব্যবহারের শর্ত অনুযায়ী Free Tier বা Key-free Access থাকলে সেটি ব্যবহার করা যাবে।
+
+৭৯. Voice Integration
+
+Android Speech Recognition এবং Text-to-Speech ব্যবহার করবে।
+
+Settings:
+
+- Voice Input On/Off।
+- বাংলা Voice।
+- English Voice।
+- Voice Speed।
+- Voice Pitch।
+- Test Voice।
+
+সমর্থিত হলে Offline Speech Recognition ব্যবহার করা যাবে।
+
+সাধারণ ভয়েস ব্যবহারের জন্য আলাদা Paid API বাধ্যতামূলক করবে না।
+
+৮০. Custom AI Provider
+
+ভবিষ্যতে নতুন AI Provider যোগ করার জন্য:
+
+- Provider Name।
+- HTTPS Base URL।
+- API Key।
+- Model ID।
+- Supported API Format।
+- Request Timeout।
+- Test Connection।
+
+শুধু বাস্তবে সমর্থিত API Format ব্যবহার করবে।
+
+Custom Endpoint-এ ব্যক্তিগত তথ্য পাঠানোর আগে সতর্কতা ও অনুমতি নিতে হবে।
+
+৮১. API Security
+
+- সব গোপন API Key Android Keystore-ভিত্তিক Encryption দিয়ে সংরক্ষণ করবে।
+- Source Code-এ গোপন Key Hardcode করবে না।
+- API Key Log-এ দেখাবে না।
+- Backup বা Farm Copy-তে API Key থাকবে না।
+- Worker API Key দেখতে পারবে না।
+- API Key দেখানোর আগে Admin Verification লাগবে।
+- API Key পরিবর্তন বা Delete করতে PIN লাগবে।
+- API Rate Limit Handle করবে।
+- Network Error Handle করবে।
+- Billing প্রয়োজন হলে জানাবে।
+- Daily Request Limit থাকবে।
+- Monthly Usage Limit থাকবে।
+
+কোনো API Key না দিলেও মূল Offline App সম্পূর্ণ কাজ করবে।
+
+Gemini, Grok এবং অন্যান্য API-এর Free Tier বা খরচ Provider-এর বর্তমান নিয়ম অনুযায়ী হবে। বিনামূল্যে অসীম ব্যবহার সম্ভব বলে দাবি করবে না।
+
+---
+
+PART O — DATABASE, PERFORMANCE & DEVELOPMENT
+
+৮২. Database Architecture
+
+Room Database ব্যবহার করে সম্পর্কযুক্ত Database তৈরি করো।
+
+প্রধান Entity:
+
+- Farms
+- Users
+- FarmMembers
+- Permissions
+- Species
+- Breeds
+- Animals
+- AnimalMedia
+- AnimalTransfers
+- HealthRecords
+- Treatments
+- MedicineRecords
+- Vaccinations
+- DewormingRecords
+- BreedingRecords
+- Pregnancies
+- BirthRecords
+- WeightRecords
+- FeedItems
+- FeedPlans
+- FeedConsumption
+- FeedFormulas
+- FodderPlots
+- PlantingRecords
+- HarvestRecords
+- IrrigationRecords
+- FertilizerRecords
+- SilageBatches
+- PoultryBatches
+- PoultryDailyRecords
+- EggRecords
+- HatcheryRecords
+- MilkRecords
+- Transactions
+- IncomeCategories
+- ExpenseCategories
+- Buyers
+- Suppliers
+- Sales
+- Invoices
+- InventoryItems
+- StockMovements
+- Equipment
+- Workers
+- Attendance
+- Salaries
+- Tasks
+- Notifications
+- Reminders
+- FarmTemplates
+- ShareInvites
+- SharePermissions
+- AuditLogs
+- BackupHistory
+- SyncQueue
+- AIChats
+- AIMessages
+- AppSettings
+
+প্রতিটি প্রয়োজনীয় Record-এ থাকবে:
+
+- Unique ID।
+- Farm ID।
+- Animal ID অথবা Batch ID।
+- Created At।
+- Updated At।
+- Created By।
+- Version।
+- Deleted Status।
+- Sync Status।
+
+Foreign Key, Index, Database Transaction এবং Referential Integrity ব্যবহার করবে।
+
+একটি রেকর্ড Save করার সময় সংশ্লিষ্ট একাধিক Database পরিবর্তন প্রয়োজন হলে Atomic Transaction ব্যবহার করবে।
+
+৮৩. Offline First
+
+ইন্টারনেট ছাড়া কাজ করবে:
+
+- পশু তৈরি।
+- QR Code।
+- Barcode।
+- PIN Security।
+- স্বাস্থ্য।
+- চিকিৎসা।
+- আয়-ব্যয়।
+- খাদ্য।
+- ওজন।
+- প্রজনন।
+- ঘাস চাষ।
+- পোলট্রি।
+- দুধ।
+- ডিম।
+- কর্মচারী।
+- স্টক।
+- Calculator।
+- রিপোর্ট।
+- Local Notification।
+- Local Backup।
+- Farm Copy।
+- Search।
+
+ইন্টারনেট প্রয়োজন এমন ফিচারে Offline Message দেখাবে।
+
+অন্য কোনো ফিচার বন্ধ করবে না।
+
+৮৪. Search & Filter
+
+Global Search থেকে খুঁজে পাওয়া যাবে:
+
+- পশুর নাম।
+- Unique ID।
+- রোগ।
+- ওষুধ।
+- খাদ্য।
+- কর্মচারী।
+- ক্রেতা।
+- সরবরাহকারী।
+- লেনদেন।
+- রিপোর্ট।
+- খামার।
+- পোলট্রি ব্যাচ।
+
+Search Result-এ Category Icon থাকবে।
+
+Result-এ চাপ দিলে সরাসরি সংশ্লিষ্ট Profile বা Record খুলবে।
+
+৮৫. Performance
+
+- Fast Startup।
+- Lazy Loading।
+- Pagination।
+- Efficient Database Query।
+- Image Compression।
+- Thumbnail Generation।
+- Background Processing।
+- Battery Friendly।
+- Large Dataset Support।
+- Crash Recovery।
+- Database Migration।
+- Network Retry।
+- Sync Retry।
+- Input Validation।
+
+হাজার হাজার পশু ও রেকর্ড থাকলেও অ্যাপ দ্রুত চলতে হবে।
+
+৮৬. Technical Stack
+
+আমি Native Android App চাই।
+
+ব্যবহার করবে:
+
+- Kotlin।
+- Jetpack Compose।
+- Material 3।
+- Clean Architecture।
+- MVVM।
+- Room Database।
+- Repository Pattern।
+- Dependency Injection।
+- Kotlin Coroutines।
+- Flow।
+- Android Keystore।
+- Android Biometric API।
+- WorkManager।
+- Firebase Firestore।
+- Firebase Authentication।
+- Firebase Cloud Messaging।
+- Firebase Storage, ঐচ্ছিক।
+- Gemini API।
+- Grok API।
+- ZXing।
+- Google Drive OAuth।
+- Android Share Intent।
+- Storage Access Framework।
+- Gradle।
+- GitHub Actions।
+
+Google AI Studio সরাসরি Native Android APK তৈরি করতে না পারলে সম্পূর্ণ Native Android Source Code এবং GitHub Build Configuration তৈরি করবে।
+
+আমার অনুমতি ছাড়া শুধু Web App তৈরি করে সেটিকে Native Android APK বলে দাবি করবে না।
+
+৮৭. Existing GitHub Repository
+
+আমার বিদ্যমান রিপোজিটরি:
+
+https://github.com/mdtushar6/smart-farm-manager
+
+আগের কোড পরীক্ষা করো।
+
+যেসব ফিচার কার্যকর আছে সেগুলো অক্ষত রাখো।
+
+অসম্পূর্ণ ফিচার সম্পূর্ণ করো।
+
+নতুন ফিচার যোগ করো।
+
+পুরোনো Database-এর তথ্য নতুন Database-এ Migration করো।
+
+GitHub Access থাকলে কোড Commit ও Upload করো।
+
+Access না থাকলে সম্পূর্ণ Project Files প্রদান করো।
+
+৮৮. Testing Requirements
+
+প্রতিটি ফিচার পরীক্ষা করতে হবে।
+
+বিশেষভাবে:
+
+- নতুন পশু তৈরি।
+- Unique ID তৈরি।
+- Duplicate ID Prevention।
+- QR Code তৈরি।
+- QR Scan।
+- পশুর Profile পরিবর্তনের পর ID অপরিবর্তিত থাকা।
+- Profile পরিবর্তনের পর QR অপরিবর্তিত থাকা।
+- প্রতিটি পশুর আলাদা স্বাস্থ্য রেকর্ড।
+- আলাদা আয়-ব্যয়।
+- সঠিক লাভ-লোকসান।
+- PIN তৈরি।
+- দুইবার PIN মিলানো।
+- ভুল PIN।
+- সঠিক PIN।
+- PIN পরিবর্তন।
+- PIN Lockout।
+- PIN Bypass Prevention।
+- Edit Protection।
+- Delete Protection।
+- Recycle Bin।
+- API Key Save।
+- API Connection Test।
+- Invalid API Key।
+- Offline Mode।
+- Database Persistence।
+- Backup।
+- Restore।
+- Farm Copy।
+- Cloud Sync।
+- Multi-Farm Isolation।
+- Permission Enforcement।
+- PDF Export।
+- Excel Export।
+- বাংলা Font।
+- Dark Mode।
+- Notification।
+- Database Migration।
+- Android Build।
+
+যে ফিচার পরীক্ষা করা হয়নি সেটিকে Tested বলে দাবি করবে না।
+
+৮৯. Development Rules
+
+১. শুধু UI তৈরি করবে না।
+
+২. কোনো Dummy Button থাকবে না।
+
+৩. কোনো Fake API Response থাকবে না।
+
+৪. কোনো Fake Calculation থাকবে না।
+
+৫. সব তথ্য Database-এ স্থায়ীভাবে সংরক্ষণ করতে হবে।
+
+৬. সব Module একে অপরের সঙ্গে সংযুক্ত করতে হবে।
+
+৭. প্রতিটি পশুর স্থায়ী ID ও QR Code অপরিবর্তিত রাখতে হবে।
+
+৮. প্রতিটি পশুর আলাদা স্বাস্থ্য, আয়, ব্যয় ও লাভ-লোকসান থাকতে হবে।
+
+৯. PIN ছাড়া কোনো বিদ্যমান তথ্য Edit বা Delete করা যাবে না।
+
+১০. Settings থেকে প্রয়োজনীয় API Configuration দিতে পারতে হবে।
+
+১১. বাধ্যতামূলক Login থাকবে না।
+
+১২. বাধ্যতামূলক Paid Service থাকবে না।
+
+১৩. কোনো ব্যক্তিগত তথ্য অনুমতি ছাড়া অন্য সার্ভারে পাঠানো যাবে না।
+
+১৪. পুরোনো কার্যকর ফিচার নষ্ট করা যাবে না।
+
+১৫. পুরোনো তথ্য হারানো যাবে না।
+
+১৬. প্রতিটি ফিচারের Input Validation থাকতে হবে।
+
+১৭. সব Error সুন্দরভাবে Handle করতে হবে।
+
+১৮. আমাকে বারবার একই ফিচার যোগ করার কথা বলতে বাধ্য করবে না।
+
+১৯. প্রকৃত প্রযুক্তিগত সীমাবদ্ধতা স্পষ্টভাবে জানাবে।
+
+২০. অসম্পূর্ণ ফিচারকে সম্পূর্ণ বলবে না।
+
+২১. বড় Project হওয়ায় প্রয়োজন অনুযায়ী Module-ভিত্তিক Development করবে এবং Implementation Checklist বজায় রাখবে।
+
+২২. কোনো Module অসম্পূর্ণ থাকলে পরবর্তী Development Phase-এ সেটি সম্পূর্ণ করবে।
+
+২৩. প্রতিটি Module-এর কাজ শেষ হলে Build ও Test করবে।
+
+৯০. Final Deliverables
+
+কাজ শেষে আমাকে প্রদান করবে:
+
+- সম্পূর্ণ কার্যকর Tushar Agro Farm App।
+- সম্পূর্ণ Native Android Source Code।
+- Android Studio Project।
+- Database Schema।
+- Firebase Security Rules।
+- API Settings System।
+- GitHub Repository।
+- GitHub Actions Workflow।
+- Installable Debug APK।
+- Release APK Build Configuration।
+- বাংলা Installation Guide।
+- বাংলা User Manual।
+- API Key Setup Guide।
+- Firebase Setup Guide।
+- Google Drive Setup Guide।
+- Feature Completion Report।
+- Testing Report।
+- Known Limitations।
+- অসম্পূর্ণ ফিচারের সঠিক তালিকা, যদি থাকে।
+
+আমার উদ্দেশ্য একটি ছোট Demo App তৈরি করা নয়।
+
+আমি একটি পূর্ণাঙ্গ, নিরাপদ, সুন্দর, দ্রুত, আধুনিক এবং দীর্ঘমেয়াদি ব্যবহারযোগ্য Universal Livestock & Poultry Farm Management System তৈরি করতে চাই।
+
+বিশেষভাবে প্রতিটি পশুর আলাদা Profile, Health Record, Income, Expense, Profit & Loss, Permanent Unique ID, Permanent QR Code এবং Mandatory PIN Security নিশ্চিত করবে।
+
+অ্যাপের Settings থেকে আমি নিজে Gemini, Grok, Firebase এবং অন্যান্য প্রয়োজনীয় API Configuration দিতে পারব।
+
+এখন শুধু পরিকল্পনা বা ফিচারের তালিকা দিয়ে থেমে না থেকে সরাসরি কার্যকর কোড তৈরি শুরু করো। সমস্ত Module বাস্তবায়ন করো, Database সংযুক্ত করো, সুন্দর UI তৈরি করো, নিরাপত্তা নিশ্চিত করো, পরীক্ষা করো এবং কার্যকর অ্যাপ তৈরি করে দাও।

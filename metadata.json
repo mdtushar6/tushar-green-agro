@@ -1,0 +1,11 @@
+{
+  "name": "Tushar green agro Manager",
+  "description": "Monitor and optimize agricultural operations with real-time data tracking, automated irrigation, and intelligent crop management tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

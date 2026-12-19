@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tushar Green Agro</string>
+    <string name="subtitle">Universal Livestock &amp; Poultry Manager</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="animals">Animals</string>
+    <string name="poultry">Poultry</string>
+    <string name="health">Health &amp; Vet</string>
+    <string name="finance">Finance</string>
+    <string name="settings">Settings</string>
+</resources>

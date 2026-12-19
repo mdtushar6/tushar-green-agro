@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <title>Tushar Green Agro — Dark Midnight Edition Logo</title>
+  <rect x="32" y="32" width="960" height="960" rx="228" fill="#0B1924" />
+  <rect x="52" y="52" width="920" height="920" rx="210" stroke="#10B981" stroke-opacity="0.35" stroke-width="6" />
+  <path d="M524 278 C610 218 730 238 784 328" stroke="#D4AF37" stroke-width="26" stroke-linecap="round" />
+  <circle cx="678" cy="298" r="46" fill="#D4AF37" />
+  <path d="M188 690 C208 424 358 228 584 182 C568 416 446 616 250 708 Z" fill="#10B981" />
+  <path d="M242 666 C348 538 450 404 544 242" stroke="#0B1924" stroke-width="18" stroke-linecap="round" />
+  <path d="M446 672 L456 544 C462 478 498 428 552 406 C546 370 558 338 586 322 C578 352 586 374 606 388 C638 386 672 396 694 420 L718 452 C726 468 714 492 694 498 L658 504 L652 672 Z" fill="#00695C" fill-opacity="0.6" />
+  <path d="M518 672 C522 574 550 510 598 474 C582 430 598 378 640 356 C622 392 624 426 642 448 C662 444 684 448 702 458 C734 430 766 428 784 442 C768 468 750 484 736 492 L792 530 C804 538 806 554 794 568 L768 592 C754 604 734 602 718 592 L706 618 C714 634 714 654 704 672 Z" fill="#FFFFFF" />
+  <circle cx="718" cy="512" r="11" fill="#0B1924" />
+  <path d="M210 774 Q512 698 814 774" stroke="#D4AF37" stroke-width="20" stroke-linecap="round" />
+  <path d="M396 814 H468 M432 814 V874 M528 814 C500 814 484 828 484 844 C484 862 500 874 526 874 C544 874 554 864 554 846 H526 M576 874 L604 814 L632 874 M586 854 H622" stroke="#10B981" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

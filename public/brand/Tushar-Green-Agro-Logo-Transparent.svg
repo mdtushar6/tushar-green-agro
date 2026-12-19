@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <title>Tushar Green Agro — Transparent Background Logo</title>
+  <defs>
+    <linearGradient id="tgaLeafTrans" x1="160" y1="740" x2="560" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="55%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#00695C" />
+    </linearGradient>
+    <linearGradient id="tgaGoldTrans" x1="220" y1="200" x2="820" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#D4AF37" />
+    </linearGradient>
+  </defs>
+
+  <path d="M542 246 C628 190 744 218 794 308 C738 242 628 224 548 266 Z" fill="url(#tgaGoldTrans)" />
+  <circle cx="678" cy="296" r="46" fill="url(#tgaGoldTrans)" />
+
+  <path d="M168 696 C192 414 348 206 582 158 C564 404 436 616 232 714 Z" fill="url(#tgaLeafTrans)" />
+  <path d="M222 672 C328 536 432 394 536 226 C444 400 344 544 242 684 Z" fill="#FFFFFF" />
+
+  <path d="M442 686 L452 544 C458 474 496 420 556 396 C548 356 560 320 594 302 C584 336 592 362 614 378 C648 376 682 388 704 414 L726 446 C734 462 720 486 700 492 L662 498 L658 686 Z" fill="#00695C" fill-opacity="0.32" />
+  <path d="M518 686 C522 574 552 508 604 470 C588 418 608 360 656 340 C634 382 636 420 656 444 C676 440 698 444 716 454 C748 428 784 428 800 444 C782 470 762 484 748 492 L804 530 C816 538 816 554 804 568 L774 594 C760 606 740 604 726 594 C732 610 726 626 712 636 L718 686 Z" fill="#064E3B" />
+  <circle cx="728" cy="512" r="11" fill="#FFFFFF" />
+
+  <path d="M180 774 Q512 694 844 774 Q512 720 180 774 Z" fill="url(#tgaGoldTrans)" />
+
+  <path
+    d="M388 832 H468 M428 832 V898 M532 832 C502 832 484 846 484 864 C484 884 502 898 530 898 C550 898 560 888 560 868 H530 M584 898 L614 832 L644 898 M594 876 H634"
+    stroke="#064E3B"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

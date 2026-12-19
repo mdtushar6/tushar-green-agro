@@ -1,0 +1,1588 @@
+নিচের Master Development Prompt সম্পূর্ণ কপি করে Google AI Studio-তে দাও। সঙ্গে তোমার দেওয়া ৬টি ছবিও আপলোড করবে।
+
+তোমার আগের সব ফিচার, নতুন টিকা ব্যবস্থাপনা, অটোমেটিক রিমাইন্ডার, খাবারের ফর্মুলা, AI, নিরাপত্তা এবং নতুন অ্যাপের নাম Tushar Green Agro একসঙ্গে যুক্ত করে সাজিয়ে দিয়েছি।
+
+
+---
+
+MASTER DEVELOPMENT PROMPT
+
+TUSHAR GREEN AGRO
+
+Professional AI-Powered Livestock & Poultry Farm Management System
+
+আমার বর্তমান অ্যাপটিকে একটি পূর্ণাঙ্গ Professional Smart Farm Management System হিসেবে উন্নত করো।
+
+তুমি একজন Senior Android Developer, Software Architect, AI Engineer, Database Engineer, Veterinary Data System Designer এবং Professional UI/UX Designer হিসেবে কাজ করবে।
+
+বর্তমান প্রজেক্টের সম্পূর্ণ সোর্স কোড পরীক্ষা করে নিচের সমস্ত ফিচার বাস্তবায়ন করো।
+
+১. বাধ্যতামূলক নির্দেশনা
+
+- প্রথমে বর্তমান সম্পূর্ণ সোর্স কোড পরীক্ষা করো।
+- Database, API, Navigation, UI, Background Service এবং Notification System পরীক্ষা করো।
+- কোন ফিচার সম্পূর্ণ কার্যকর, আংশিক কার্যকর, শুধু UI এবং অনুপস্থিত, তার তালিকা তৈরি করো।
+- বর্তমান কার্যকর ফিচারগুলো সংরক্ষণ করো।
+- পুরোনো পশুর প্রোফাইল, ছবি, QR Code, Unique ID এবং রেকর্ড মুছে ফেলবে না।
+- প্রয়োজন ছাড়া Package Name, Application ID এবং Database Identity পরিবর্তন করবে না।
+- বিদ্যমান GitHub Integration ঠিক রাখবে।
+- কোনো Fake Button, Dummy Data, Static Dashboard অথবা Demo Feature রাখবে না।
+- প্রতিটি বাটনের সঙ্গে বাস্তব কার্যকারিতা যুক্ত করবে।
+- অ্যাপ বন্ধ করে পুনরায় চালু করলেও ডেটা থাকতে হবে।
+- প্রথমবার ব্যবহারে Login বাধ্যতামূলক থাকবে না।
+- শুধু পরিকল্পনা তৈরি করে কাজ শেষ করবে না। সরাসরি বর্তমান প্রজেক্টে কোড বাস্তবায়ন করবে।
+- বর্তমান প্রজেক্ট Web App হলে সেটি শনাক্ত করবে এবং Native Android সুবিধাগুলোর জন্য প্রয়োজনীয় Android Integration বাস্তবায়ন করবে। Browser Preview-কে Android Background Service হিসেবে দেখাবে না।
+
+
+---
+
+২. সম্পূর্ণ অ্যাপের নাম ও ব্র্যান্ডিং পরিবর্তন
+
+New Official Application Name — Tushar Green Agro
+
+বর্তমান Tushar Agro Farm নামটি ব্যবহারকারীর কাছে দৃশ্যমান সব জায়গা থেকে পরিবর্তন করে Tushar Green Agro করবে।
+
+পরিবর্তন করতে হবে—
+
+- Android Launcher
+- Application Icon
+- Splash Screen
+- Login Screen, যদি থাকে
+- Home Dashboard
+- Settings
+- About Page
+- Notification
+- PDF Reports
+- Invoice
+- Backup Interface
+- QR Card
+- Shareable Reports
+- AI Assistant
+
+নতুন ডিজাইন
+
+বিষয়	ডিজাইন
+
+Primary Color	Deep Green #075E45
+Secondary Color	Dark Teal #00695C
+Dark Background	Deep Navy #0D1B24
+Light Background	#F5F8F7
+Card Background	Pure White
+Success	Green
+Warning	Amber
+Overdue	Red
+UI Style	Premium Apple-inspired
+Language	বাংলা ও English
+Currency	BDT ৳
+Timezone	Asia/Dhaka
+Date Format	DD-MM-YYYY
+
+
+নতুন লোগোতে সবুজ পাতা, খামার ও প্রাণিসম্পদের পরিচয় ফুটিয়ে তুলবে।
+
+Light Mode, Dark Mode এবং System Default থাকবে।
+
+
+---
+
+৩. Universal Animal Management System
+
+অ্যাপটি সব ধরনের গবাদিপশু ও পাখির জন্য ব্যবহারযোগ্য করতে হবে।
+
+Supported Species
+
+- গরু
+- ছাগল
+- মহিষ
+- ভেড়া
+- হাঁস
+- মুরগি
+- কবুতর
+- কোয়েল
+- খরগোশ
+- টার্কি
+- অন্যান্য পশু-পাখি
+
+ব্যবহারকারী নিজে নতুন Species এবং Breed তৈরি করতে পারবে।
+
+Animal Registration
+
+নতুন পশু যোগ করার সময় নিচের তথ্য থাকবে।
+
+- Permanent Animal ID
+- Automatic UUID
+- Automatic QR Code
+- পশুর নাম
+- একাধিক ছবি
+- প্রজাতি
+- জাত
+- লিঙ্গ
+- জন্মতারিখ
+- স্বয়ংক্রিয় বর্তমান বয়স
+- আনুমানিক বয়স
+- রং
+- বর্তমান ওজন
+- খামারে জন্ম / ক্রয় / স্থানান্তর
+- ক্রয়ের তারিখ
+- ক্রয়মূল্য
+- বিক্রেতার তথ্য
+- মা ও বাবার ID
+- শেড ও পেন
+- পূর্বের রোগের ইতিহাস
+- পূর্বের চিকিৎসার ইতিহাস
+- পূর্বের টিকার ইতিহাস
+- প্রয়োজনীয় ডকুমেন্ট
+- নোট
+
+জন্মতারিখ দিলে বয়স স্বয়ংক্রিয়ভাবে বছর, মাস ও দিনে হিসাব করবে।
+
+জন্মতারিখ জানা না থাকলে বয়স থেকে আনুমানিক জন্মতারিখ তৈরি করে Estimated হিসেবে সংরক্ষণ করবে।
+
+Permanent ID System
+
+উদাহরণ—
+
+- GOAT-0001
+- COW-0001
+- SHEEP-0001
+- DUCK-0001
+- CHICKEN-0001
+
+প্রোফাইল Edit করলে ID অথবা QR Code পরিবর্তন হবে না।
+
+বিক্রি, মৃত্যু অথবা Archive করার পরেও একই ID অন্য কোনো প্রাণীকে দেওয়া যাবে না।
+
+Batch Registration
+
+একসঙ্গে ১০০, ৫০০ বা ১০০০ মুরগি, হাঁস অথবা অন্যান্য প্রাণী যোগ করার সুবিধা থাকবে।
+
+দুটি পদ্ধতি থাকবে—
+
+- Individual Animal Tracking
+- Flock / Batch Tracking
+
+Batch থেকে নির্দিষ্ট প্রাণীকে পরবর্তী সময়ে Individual Profile-এ স্থানান্তর করা যাবে। মোট সংখ্যা যেন দ্বিগুণ না হয়।
+
+
+---
+
+৪. AI Automatic Vaccination Management System
+
+এটি অ্যাপের সবচেয়ে গুরুত্বপূর্ণ ফিচারগুলোর একটি হবে।
+
+একটি dedicated engine তৈরি করো।
+
+AutomaticVaccinationScheduleEngine
+
+আমি একটি পশুর নাম, প্রজাতি, জন্মতারিখ এবং প্রয়োজনীয় ইতিহাস দিয়ে Save করার সঙ্গে সঙ্গে অ্যাপ স্বয়ংক্রিয়ভাবে—
+
+1. বর্তমান বয়স হিসাব করবে।
+2. প্রজাতি ও জাত শনাক্ত করবে।
+3. পূর্বের টিকার ইতিহাস পরীক্ষা করবে।
+4. অনুমোদিত টিকার সময়সূচি খুঁজবে।
+5. প্রযোজ্য টিকার তারিখ নির্ধারণ করবে।
+6. প্রয়োজনীয় Booster শনাক্ত করবে।
+7. পরবর্তী টিকার Task তৈরি করবে।
+8. Vaccination Calendar আপডেট করবে।
+9. Reminder তৈরি করবে।
+10. প্রয়োজনীয় টিকার মজুত পরীক্ষা করবে।
+11. টিকা কেনার সম্ভাব্য খরচ হিসাব করবে।
+12. Veterinary Review প্রয়োজন হলে জানাবে।
+
+প্রতিটি প্রাণীর জন্য আমাকে আলাদাভাবে Reminder তৈরি করতে হবে না।
+
+৪.১ Veterinary Schedule Library
+
+আমার দেওয়া ছবি এবং টেবিলগুলো Reference Data হিসেবে সংরক্ষণ করো।
+
+নিচের রোগ ও টিকার জন্য তথ্য যুক্ত করার ব্যবস্থা রাখো।
+
+ছাগল ও ভেড়া
+
+- PPR
+- Goat Pox
+- Sheep Pox
+- FMD
+- Enterotoxemia
+- CD/T
+- Tetanus
+- Hemorrhagic Septicemia
+- Anthrax
+- Rabies
+
+গরু ও মহিষ
+
+- FMD
+- Anthrax
+- Black Quarter
+- Hemorrhagic Septicemia
+- Lumpy Skin Disease
+- Brucellosis
+- Rabies
+- অন্যান্য অনুমোদিত টিকা
+
+হাঁস-মুরগি ও অন্যান্য পাখি
+
+- Newcastle / Ranikhet
+- Baby Chick Ranikhet
+- Gumboro
+- Fowl Pox
+- Fowl Cholera
+- Duck Plague
+- Duck Cholera
+- Marek's Disease
+- অন্যান্য অনুমোদিত টিকা
+
+এই তালিকা Vaccine Catalog হিসেবে থাকবে। সব প্রাণীর জন্য সব টিকা বাধ্যতামূলক ধরে নেওয়া যাবে না।
+
+আমার সরবরাহ করা ভিডিওর তথ্য
+
+নিচের তথ্যগুলো পৃথক Unverified Reference হিসেবে সংরক্ষণ করবে।
+
+টিকা	ভিডিওতে উল্লেখিত প্রথম বয়স	বুস্টার ও পুনরাবৃত্তি	উল্লেখিত মূল্য
+
+PPR	৪ মাসের বেশি	বছরে একবার, আগে দিলে বিশেষ বুস্টার নির্দেশনা	৳৫০
+Goat Pox	১ মাস	২ মাস বয়সে দ্বিতীয় ডোজ, এরপর ৬ মাস অন্তর	৳৫৫
+FMD	৪ মাস	২১ দিন পর বুস্টার, এরপর ৪ মাস অন্তর	৳৯৬–১৬০
+
+
+সরবরাহ করা মূল টেবিলের প্রয়োগমাত্রা, ব্যবহারের পদ্ধতি, ভায়ালের তথ্য এবং ছবির সময়সূচিও উৎসসহ Reference Library-তে রাখবে।
+
+গুরুত্বপূর্ণ নিরাপত্তা নির্দেশনা
+
+ছবিগুলোতে একই টিকার বয়স ও সময়সূচি নিয়ে ভিন্ন তথ্য রয়েছে। কোনো ছবি, Facebook পোস্ট অথবা ভিডিওর তথ্য সরাসরি Verified Schedule হিসেবে চালু করবে না।
+
+বাংলাদেশের প্রাণিসম্পদ অধিদপ্তরের প্রযোজ্য নির্দেশিকা, নির্দিষ্ট ভ্যাকসিনের অনুমোদিত লেবেল এবং নিবন্ধিত পশুচিকিৎসকের নির্দেশনা যাচাই করে Schedule সক্রিয় করবে।
+
+অস্পষ্ট ছবির লেখা অনুমান করে পূরণ করবে না।
+
+প্রতিটি Schedule-এ থাকবে—
+
+- Vaccine Name
+- Disease Name
+- Species
+- Applicable Breed
+- Minimum Age
+- Maximum Age
+- First Dose
+- Booster Dose
+- Repeat Interval
+- Previous Dose Requirement
+- Maternal Immunity Condition
+- Product Name
+- Manufacturer
+- Dose Information
+- Administration Method
+- Storage Instructions
+- Price
+- Doses Per Vial
+- Source URL অথবা Document
+- Source Version
+- Last Reviewed Date
+- Approved By
+- Approval Status
+- Special Conditions
+
+চার ধরনের স্ট্যাটাস থাকবে—
+
+- Verified Schedule
+- Veterinary Review Required
+- Veterinarian-Entered Instruction
+- Historical Record
+
+যাচাই করা তথ্য পাওয়া না গেলে ভুল তারিখ তৈরি না করে দেখাবে—
+
+“এই টিকার সময়সূচি নিশ্চিত করতে পশুচিকিৎসকের পরামর্শ প্রয়োজন।”
+
+
+---
+
+৫. Newborn ও Purchased Animal Automatic Workflow
+
+খামারে জন্ম নেওয়া প্রাণী
+
+নতুন বাচ্চার জন্মতারিখ যোগ করার পর অনুমোদিত Schedule অনুযায়ী প্রয়োজনীয় টিকার তারিখ তৈরি হবে।
+
+উদাহরণ হিসেবে কোনো অনুমোদিত টিকার প্রয়োজনীয় বয়স ৭ দিন হলে—
+
+তথ্য	তারিখ
+
+জন্ম	১ জানুয়ারি
+টিকার নির্ধারিত তারিখ	৮ জানুয়ারি
+Reminder শুরু	নিবন্ধনের সঙ্গে সঙ্গে
+Reminder বন্ধ	টিকা দেওয়ার রেকর্ড সংরক্ষণের পর
+
+
+এটি কেবল সফটওয়্যার হিসাব পরীক্ষার উদাহরণ।
+
+ক্রয় করা প্রাণী
+
+ক্রয় করা প্রাণীর ক্ষেত্রে তিনটি অপশন থাকবে।
+
+- পূর্বের টিকার সম্পূর্ণ ইতিহাস জানা আছে।
+- আংশিক ইতিহাস জানা আছে।
+- কোনো ইতিহাস জানা নেই।
+
+ইতিহাস জানা না থাকলে দেখাবে—
+
+“পূর্বের টিকার তথ্য অজানা — পশুচিকিৎসকের যাচাই প্রয়োজন।”
+
+ইতিহাস অজানা মানেই টিকা দেওয়া হয়নি, এমন ধারণা করবে না।
+
+পশুচিকিৎসকের নিশ্চিত নির্দেশনা যোগ করার পর স্বয়ংক্রিয় Reminder চালু হবে।
+
+
+---
+
+৬. Automatic Smart Reminder System
+
+একটি dedicated engine তৈরি করো।
+
+SmartVaccinationReminderEngine
+
+Reminder Rules
+
+টিকা দেওয়ার বাকি সময়	অ্যাপের কার্যক্রম
+
+৪৫ দিন	১৫ দিন পর Reminder শুরু
+৩০ দিন	আজ থেকেই Reminder
+১৫ দিন	আজ থেকেই Reminder
+৭ দিন	আজ থেকেই Reminder
+১ দিন	আগামীকালের জরুরি Reminder
+আজ	Due Today
+সময় পার হয়েছে	Overdue
+টিকা দেওয়া হয়েছে	সংশ্লিষ্ট Reminder বন্ধ
+
+
+প্রতিদিন বাংলাদেশ সময় দুপুর ১২টার মধ্যে Notification দেওয়ার চেষ্টা করবে।
+
+Android Background Restriction-এর কারণে সঠিক মিনিটে Notification নিশ্চিত করা সম্ভব না হলে প্রকৃত সীমাবদ্ধতা জানাবে।
+
+টিকা দেওয়া না হওয়া পর্যন্ত প্রতিদিন Notification চলবে।
+
+Notification Example
+
+💉 আজকের টিকার রিমাইন্ডার
+
+টিকা — FMD
+নির্ধারিত তারিখ — ১৫ মার্চ
+মোট বাকি — ৫টি প্রাণী
+
+- GOAT-0001 — টুশি
+- GOAT-0002 — কালু
+- GOAT-0003 — রানি
+- GOAT-0004 — মনি
+- GOAT-0005 — সাদা
+
+Notification Actions—
+
+- বিস্তারিত দেখুন
+- টিকা দেওয়া হয়েছে
+- পরে মনে করিয়ে দিন
+
+একই টিকা এবং একই নির্ধারিত তারিখ হলে একটি Group Notification তৈরি হবে।
+
+বড় তালিকা হলে Notification-এ সংক্ষিপ্ত তালিকা এবং View All অপশনে সম্পূর্ণ তালিকা থাকবে।
+
+
+---
+
+৭. Group Vaccination Management
+
+উদাহরণ হিসেবে ১০টি ছাগলের একই দিনে একই টিকা প্রয়োজন।
+
+একটি Group তৈরি হবে।
+
+আমি যদি ৬টি ছাগলকে টিকা দিই, তাহলে—
+
+- ৬টি Completed হবে।
+- ৪টি Pending থাকবে।
+- পরবর্তী Notification-এ শুধু বাকি ৪টি থাকবে।
+- সম্পন্ন ৬টির টিকার ইতিহাস আলাদাভাবে সংরক্ষিত হবে।
+- অনুমোদিত নিয়ম অনুযায়ী প্রত্যেকটির পরবর্তী ডোজ হিসাব হবে।
+
+প্রতিটি প্রাণীর পাশে আলাদা Checkbox থাকবে।
+
+Confirmation ছাড়া কোনো প্রাণীকে Completed করা যাবে না।
+
+
+---
+
+৮. Daily Reminder Inbox
+
+মূল Navigation-এ একটি আলাদা Reminder Inbox তৈরি করো।
+
+Tabs
+
+- আজ
+- আগামীকাল
+- আগামী ৭ দিন
+- সব রিমাইন্ডার
+- বাকি
+- সময় পার হয়েছে
+- সম্পন্ন
+- ইতিহাস
+
+Dashboard Summary
+
+- আজকের মোট Reminder
+- আজ সম্পন্ন
+- আজ বাকি
+- Overdue
+- আগামীকালের কাজ
+- আগামী ৭ দিনের কাজ
+
+Automatic Midnight Update
+
+বাংলাদেশ সময় রাত ১২টা হলে—
+
+- আজকের তারিখ স্বয়ংক্রিয়ভাবে পরিবর্তন হবে।
+- আগামীকালের Reminder আজকের তালিকায় আসবে।
+- অসম্পূর্ণ পুরোনো কাজ Overdue হবে।
+- সম্পন্ন কাজ History-তে থাকবে।
+- Original Due Date অপরিবর্তিত থাকবে।
+- Manual Refresh প্রয়োজন হবে না।
+- অ্যাপ পুনরায় চালু করলে সঠিক তারিখের তথ্য দেখাবে।
+
+Reminder Status
+
+- Scheduled
+- Reminder Active
+- Due Today
+- Viewed
+- Pending
+- Completed
+- Overdue
+- Snoozed
+- Cancelled
+
+Notification খুললে শুধু Viewed হিসেবে চিহ্নিত হবে। কাজ Completed হবে না।
+
+Snooze Options
+
+- ৩০ মিনিট পরে
+- ১ ঘণ্টা পরে
+- ৩ ঘণ্টা পরে
+- সন্ধ্যায়
+- আগামীকাল
+- Custom Time
+
+Snooze করলে টিকার প্রকৃত নির্ধারিত তারিখ পরিবর্তন হবে না।
+
+Reminder Categories
+
+- টিকা
+- কৃমিনাশক
+- ওষুধ
+- চিকিৎসা
+- স্বাস্থ্য পরীক্ষা
+- প্রজনন
+- গর্ভধারণ
+- সম্ভাব্য প্রসব
+- খাবার
+- ঘাস কাটা
+- খাদ্য ক্রয়
+- ওষুধ ক্রয়
+- খামার পরিষ্কার
+- কর্মচারীর কাজ
+- অন্যান্য Custom Reminder
+
+
+---
+
+৯. Vaccination Dashboard & Calendar
+
+মূল পেজের নাম হবে টিকা ও স্বাস্থ্য ব্যবস্থাপনা।
+
+এর মধ্যে থাকবে—
+
+1. Vaccination Dashboard
+2. Automatic Vaccination Planner
+3. All Vaccination Tasks
+4. Individual Vaccination Profile
+5. Group Vaccination
+6. Daily Reminder Inbox
+7. Vaccine Inventory
+8. Vaccination Calendar
+9. Veterinary Schedule Library
+10. Vaccination Reports
+11. Reminder Settings
+12. AI Vaccination Assistant
+
+প্রতিটি টিকার কার্ডে
+
+- পশুর ছবি
+- নাম
+- Permanent ID
+- প্রজাতি
+- টিকার নাম
+- নির্ধারিত তারিখ
+- কত দিন বাকি
+- কত দিন সময় পার হয়েছে
+- Reminder শুরুর তারিখ
+- বর্তমান অবস্থা
+- পরবর্তী সম্ভাব্য ডোজ
+
+Quick Actions
+
+- টিকা দেওয়া হয়েছে
+- বিস্তারিত
+- ইতিহাস
+- পশুর প্রোফাইল
+- পরে মনে করিয়ে দিন
+- সময়সূচি সংশোধন
+
+Calendar
+
+সম্পূর্ণ মাসের Calendar থাকবে।
+
+- 🟢 সম্পন্ন
+- 🔵 আগামী দিনের টিকা
+- 🟠 আজকের টিকা
+- 🔴 সময় পার হয়েছে
+- 🟣 Veterinary Review
+
+রঙের পাশাপাশি লিখিত Status এবং Icon থাকবে।
+
+তারিখ নির্বাচন করলে সেদিনের সব প্রাণী ও টিকার তালিকা দেখা যাবে।
+
+Species, Vaccine এবং Status অনুযায়ী Filter থাকবে।
+
+
+---
+
+১০. Individual Vaccination Record
+
+প্রতিটি পশুর প্রোফাইলে আলাদা Vaccination History থাকবে।
+
+টিকা দেওয়ার সময় সংরক্ষণ করতে হবে—
+
+- Animal ID
+- Vaccine Name
+- Disease
+- Scheduled Date
+- Actual Vaccination Date
+- Dose Sequence
+- Actual Dose
+- Manufacturer
+- Batch/Lot Number
+- Expiry Date
+- Vaccine Cost
+- Service Cost
+- Administered By
+- Veterinary Notes
+- Photo
+- Prescription
+- Next Eligible Date
+- Post-Vaccination Observation
+
+Save করার পর—
+
+- সংশ্লিষ্ট Reminder বন্ধ হবে।
+- History আপডেট হবে।
+- Inventory থেকে ব্যবহৃত পরিমাণ কমবে।
+- প্রয়োজন হলে Expense যুক্ত হবে।
+- পরবর্তী অনুমোদিত ডোজ হিসাব হবে।
+- Calendar আপডেট হবে।
+
+একই রেকর্ড দুবার Save হলে স্টক অথবা খরচ দুবার কমবে না।
+
+
+---
+
+১১. Smart Vaccine Inventory
+
+প্রতিটি টিকার জন্য থাকবে—
+
+- টিকার নাম
+- কোম্পানি
+- Batch Number
+- Purchase Date
+- Expiry Date
+- মোট ভায়াল
+- প্রতি ভায়ালে ডোজ
+- ব্যবহারযোগ্য অবশিষ্ট ডোজ
+- ক্রয়মূল্য
+- সরবরাহকারী
+- সংরক্ষণের নির্দেশনা
+- খোলা ভায়ালের তথ্য
+- নষ্ট ও অপচয়ের হিসাব
+
+Automatic Purchase Planning
+
+অ্যাপ হিসাব করবে—
+
+- আগামী ৭ দিনের প্রয়োজনীয় ডোজ
+- আগামী ৩০ দিনের প্রয়োজনীয় ডোজ
+- আগামী ৯০ দিনের প্রয়োজনীয় ডোজ
+- বর্তমান ব্যবহারযোগ্য স্টক
+- কত ডোজ কম আছে
+- কত ভায়াল কিনতে হবে
+- আনুমানিক বাজেট
+- কোন কোন প্রাণীর জন্য প্রয়োজন
+
+মেয়াদোত্তীর্ণ স্টক ব্যবহারযোগ্য হিসেবে গণনা করবে না।
+
+ভিন্ন ভ্যাকসিনের সংরক্ষণ, ভায়াল খোলার পর ব্যবহারের সময় এবং ডোজের নিয়ম আলাদাভাবে যাচাই করবে।
+
+
+---
+
+১২. Smart Feed Formula & Nutrition Calculator
+
+আমার দেওয়া ছাগলের দানাদার খাবারের ছবির ভিত্তিতে একটি Feed Formula & Nutrition Manager তৈরি করো।
+
+Reference Feed Formula
+
+উপাদান	ছবিতে উল্লেখিত পরিমাণ
+
+ভুট্টা ভাঙা / গম ভাঙা	৩৫ কেজি
+গম বা চালের ভুসি	২৫ কেজি
+সরিষা / তিলের খৈল	১৫ কেজি
+সয়াবিন মিল / ডালের খোসা	১৫ কেজি
+DCP / মিনুক গুঁড়া	২ কেজি
+মিনারেল প্রিমিক্স	১.৫ কেজি
+সাধারণ লবণ	১.৫ কেজি
+গুড় / চিটাগুড়	২ কেজি
+প্রকৃত মোট	৯৭ কেজি
+
+
+ছবিতে ১০০ কেজি লেখা থাকলেও উপাদানগুলোর যোগফল ৯৭ কেজি।
+
+এই অসংগতি অ্যাপে Validation Warning হিসেবে দেখাবে। বাকি ৩ কেজি নিজের থেকে যোগ করবে না। ছবির অস্পষ্ট উপাদানের নামও যাচাই করতে হবে।
+
+ছবিতে উল্লেখিত ১৮–২০% Crude Protein যাচাই ছাড়া নিশ্চিত পুষ্টিমান হিসেবে প্রদর্শন করবে না।
+
+এই ফর্মুলাকে Unverified Reference Recipe হিসেবে রাখবে।
+
+Feed Calculator Features
+
+- Custom Feed Recipe
+- Ingredient Management
+- Ingredient-wise Price
+- Automatic Quantity Scaling
+- Total Weight Validation
+- Cost Per Kg
+- Total Production Cost
+- Crude Protein Calculator
+- Dry Matter Calculator
+- Energy Estimation
+- Fibre
+- Calcium
+- Phosphorus
+- Ingredient Stock
+- Feed Mixing History
+- Feed Wastage
+- Recipe Version History
+
+১০, ২৫, ৫০, ১০০, ২০০ অথবা ৫০০ কেজির অনুমোদিত মিশ্রণ তৈরি করার সময় অনুপাত অনুযায়ী প্রতিটি উপাদানের পরিমাণ হিসাব করবে।
+
+Animal-Specific Nutrition
+
+খাদ্য পরিকল্পনায় বিবেচনা করবে—
+
+- প্রজাতি
+- বয়স
+- ওজন
+- জাত
+- লিঙ্গ
+- গর্ভাবস্থা
+- দুধ উৎপাদন
+- শারীরিক অবস্থা
+- বৃদ্ধির লক্ষ্য
+- বিদ্যমান খাদ্য
+- পুষ্টিবিদের নির্দেশনা
+
+AI নিজে থেকে ঝুঁকিপূর্ণ খাদ্যমাত্রা নির্ধারণ করবে না।
+
+
+---
+
+১৩. Advanced Health & Treatment Management
+
+প্রতিটি প্রাণীর সম্পূর্ণ চিকিৎসার ইতিহাস থাকবে।
+
+- রোগের নাম
+- প্রথম লক্ষণ দেখা দেওয়ার তারিখ
+- লক্ষণসমূহ
+- ছবি ও ভিডিও
+- পশুচিকিৎসকের রোগ নির্ণয়
+- চিকিৎসকের নাম ও ফোন
+- প্রেসক্রিপশন
+- ওষুধের নাম
+- কোম্পানি
+- চিকিৎসকের নির্ধারিত মাত্রা
+- দিনে কতবার
+- কত দিন
+- চিকিৎসা শুরুর তারিখ
+- চিকিৎসা শেষ হওয়ার তারিখ
+- পরবর্তী পরীক্ষা
+- চিকিৎসার খরচ
+- সম্পূর্ণ সুস্থ হওয়ার তারিখ
+- সুস্থ হতে কত দিন লেগেছে
+- পুনরায় একই রোগ হয়েছে কি না
+- Withdrawal Period
+- Quarantine Status
+
+একটি রোগের সম্পূর্ণ Treatment Timeline তৈরি হবে।
+
+আগে একই রোগ হলে কী চিকিৎসা হয়েছিল এবং কত দিনে সুস্থ হয়েছিল, তা দেখা যাবে। পুরোনো চিকিৎসা স্বয়ংক্রিয়ভাবে নতুন রোগের প্রেসক্রিপশন হিসেবে ব্যবহার করবে না।
+
+
+---
+
+১৪. Breeding, Pregnancy & Birth Management
+
+- Heat Detection Record
+- Mating Date
+- Artificial Insemination
+- Sire ID
+- Dam ID
+- Pregnancy Confirmation
+- Estimated Delivery Date
+- Pregnancy Calendar
+- Pregnancy Monitoring
+- Delivery Reminder
+- Actual Delivery Date
+- জন্ম নেওয়া বাচ্চার সংখ্যা
+- জীবিত ও মৃত বাচ্চার হিসাব
+- জন্মের ওজন
+- বাচ্চার Auto Registration
+- Family Tree
+- Pedigree
+- Inbreeding Warning
+- Reproductive Performance
+- Breeding Cost
+- সন্তানের মাধ্যমে আয়
+
+প্রজাতিভেদে যাচাই করা নিয়ম ছাড়া একই গর্ভকাল সব প্রাণীর জন্য প্রয়োগ করবে না।
+
+
+---
+
+১৫. Weight & Growth Management
+
+- ওজনের ইতিহাস
+- সাপ্তাহিক বৃদ্ধি
+- মাসিক বৃদ্ধি
+- Average Daily Gain
+- Growth Chart
+- ওজন কমে যাওয়ার সতর্কতা
+- Animal Comparison
+- Breed Comparison
+- Feed Conversion Tracking
+- ৩০, ৬০ ও ৯০ দিনের সম্ভাব্য ওজন
+- Target Weight
+- সম্ভাব্য বিক্রয় সময়
+
+পর্যাপ্ত তথ্য না থাকলে পূর্বাভাস দেখানোর পরিবর্তে প্রয়োজনীয় তথ্য জানাবে।
+
+
+---
+
+১৬. Feed & Fodder Farm Management
+
+Feed
+
+- সকাল, দুপুর ও রাতের খাবারের তালিকা
+- Animal-wise Feeding
+- Group Feeding
+- দৈনিক খাদ্য গ্রহণ
+- খাদ্য মজুত
+- খাদ্যের অপচয়
+- খাদ্যের খরচ
+- কত দিনের খাবার মজুত আছে
+- Automatic Purchase Reminder
+- Low Stock Alert
+
+ঘাসের জমি ব্যবস্থাপনা
+
+- একাধিক জমি
+- জমির নাম
+- শতক, ডেসিমেল, বর্গফুট
+- নেপিয়ার
+- পাকচং
+- জার্মান
+- অন্যান্য ঘাস
+- রোপণের তারিখ
+- সেচ
+- সার
+- শ্রমিক খরচ
+- ঘাস কাটার ইতিহাস
+- প্রতিবার উৎপাদন
+- পরবর্তী সম্ভাব্য কাটার তারিখ
+- ঘাসের মজুত
+- ঘাস বিক্রয়
+- জমিভিত্তিক লাভ-ক্ষতি
+- Fodder Rotation Planner
+
+
+---
+
+১৭. Finance & Accounting System
+
+সম্পূর্ণ আয়-ব্যয় এবং লাভ-ক্ষতির হিসাব থাকবে।
+
+Income
+
+- পশু বিক্রয়
+- দুধ বিক্রয়
+- ডিম বিক্রয়
+- বাচ্চা বিক্রয়
+- ঘাস বিক্রয়
+- গোবর ও জৈব সার বিক্রয়
+- অন্যান্য আয়
+
+Expenses
+
+- পশু ক্রয়
+- খাদ্য
+- ওষুধ
+- টিকা
+- পশুচিকিৎসক
+- শ্রমিক
+- বিদ্যুৎ
+- পানি
+- পরিবহন
+- শেড নির্মাণ
+- জমি
+- যন্ত্রপাতি
+- অন্যান্য খরচ
+
+Financial Analytics
+
+- Daily Cashbook
+- Monthly Profit & Loss
+- Yearly Report
+- Cash Flow
+- Receivable
+- Payable
+- Outstanding Balance
+- ROI
+- Break-even Analysis
+- Category-wise Expenses
+- Animal-wise Expenses
+- Species-wise Profit
+- Estimated Asset Value
+
+Lifetime Animal Profit
+
+প্রতিটি প্রাণীর জন্য জন্ম বা ক্রয় থেকে বর্তমান সময় পর্যন্ত সব আয়-ব্যয় দেখা যাবে।
+
+প্রকৃত নগদ লাভ, বর্তমান আনুমানিক বাজারমূল্য এবং ভবিষ্যৎ সম্ভাব্য লাভ আলাদা দেখাবে।
+
+একই লেনদেন একাধিকবার হিসাবে যুক্ত হবে না।
+
+
+---
+
+১৮. Production, Sales & Customer Management
+
+Production
+
+- সকাল ও সন্ধ্যার দুধ
+- দৈনিক দুধ উৎপাদন
+- প্রাণীভিত্তিক দুধ উৎপাদন
+- ডিম উৎপাদন
+- অন্যান্য উৎপাদন
+- মাসিক Production Chart
+- উৎপাদন খরচ
+- বিক্রয়যোগ্য মজুত
+
+Customer Management
+
+- ক্রেতার নাম
+- মোবাইল
+- ঠিকানা
+- WhatsApp Shortcut
+- ক্রয়ের ইতিহাস
+- পছন্দের পশু
+- বাজেট
+- বকেয়া
+- Payment History
+
+Sales
+
+- Animal Sale
+- Milk Sale
+- Egg Sale
+- Product Sale
+- Auction Management
+- Buyer Bid History
+- Reserve Price
+- Invoice
+- Receipt
+- PDF Print
+- QR Verification
+
+বিক্রয় নিশ্চিত করার আগে Confirmation নিতে হবে।
+
+
+---
+
+১৯. অন্যান্য Professional Farm Modules
+
+নিচের প্রতিটি Module বাস্তব Database ও CRUD Functionality-সহ যুক্ত করো।
+
+Shed & Pen Management
+
+- শেডের ধারণক্ষমতা
+- বর্তমান প্রাণীর সংখ্যা
+- খালি জায়গা
+- স্থানান্তরের ইতিহাস
+- Sick Pen
+- Quarantine Pen
+- Pregnancy Pen
+- Kid Pen
+
+Quarantine Management
+
+- Arrival Date
+- Health Observation
+- Veterinary Examination
+- Previous History
+- Clearance Status
+- Main Herd Transfer
+
+শুধু নির্দিষ্ট দিন পার হলেই স্বয়ংক্রিয়ভাবে সুস্থ বা ছাড়পত্রপ্রাপ্ত দেখাবে না।
+
+Water Management
+
+- পানির উৎস
+- দৈনিক ব্যবহার
+- ট্যাংকের ধারণক্ষমতা
+- পরিষ্কারের Reminder
+- পানির খরচ
+- পানির সংকট সতর্কতা
+
+Manure Business
+
+- দৈনিক গোবর সংগ্রহ
+- কম্পোস্ট উৎপাদন
+- প্যাকেজিং
+- মজুত
+- বিক্রয়
+- লাভ-ক্ষতি
+
+Worker Management
+
+- কর্মচারীর নাম
+- যোগাযোগ
+- দায়িত্ব
+- হাজিরা
+- বেতন
+- দৈনিক কাজ
+- সম্পন্ন ও অসম্পন্ন কাজ
+- কাজের ইতিহাস
+
+Asset Management
+
+- যন্ত্রপাতি
+- ক্রয়মূল্য
+- Warranty
+- Maintenance
+- Repair Cost
+- Depreciation
+- Service Reminder
+
+Emergency Management
+
+- বন্যা
+- অতিরিক্ত গরম
+- অতিরিক্ত ঠান্ডা
+- ঝড়
+- অগ্নিকাণ্ড
+- রোগের প্রাদুর্ভাব
+- খাদ্যসংকট
+- পানির সংকট
+- বিদ্যুৎ সমস্যা
+- জরুরি যোগাযোগ
+- Evacuation Checklist
+
+
+---
+
+২০. Advanced AI Farm Assistant
+
+অ্যাপের মধ্যে একটি আলাদা AI Assistant তৈরি করো।
+
+নাম হবে Tushar Green Agro AI
+
+বাংলায় প্রশ্ন করা যাবে এবং বাংলা ভাষায় উত্তর পাওয়া যাবে।
+
+উদাহরণ
+
+- আমার খামারে বর্তমানে কয়টি ছাগল আছে?
+- আজকে কোন কোন পশুকে টিকা দিতে হবে?
+- আগামী মাসে কতটি টিকা প্রয়োজন?
+- কোন প্রাণীর টিকার সময় পার হয়েছে?
+- কোন প্রাণীর টিকার ইতিহাস অসম্পূর্ণ?
+- কোন প্রাণী সবচেয়ে বেশি লাভ দিয়েছে?
+- কোন প্রাণীর ওজন কমে যাচ্ছে?
+- এই মাসে খাবারের খরচ কত?
+- কত দিনের খাবার মজুত আছে?
+- কোন ওষুধের মেয়াদ শেষ হতে যাচ্ছে?
+- কোন ছাগলের বাচ্চা হওয়ার সময় হয়েছে?
+- কোন পশু সবচেয়ে বেশি অসুস্থ হয়েছে?
+- আরও ১০টি ছাগল কিনলে কত খরচ হতে পারে?
+- গত মাসের তুলনায় এই মাসের লাভ কত?
+- আজ আমার কী কী কাজ করতে হবে?
+
+AI Features
+
+- AI Daily Farm Summary
+- AI Vaccination Assistant
+- AI Health Record Analysis
+- AI Feed Cost Analysis
+- AI Expense Analysis
+- AI Growth Analysis
+- AI Inventory Analysis
+- AI Farm Expansion Planner
+- AI Report Generator
+- বাংলা Voice Input
+- বাংলা Voice Output
+
+AI API Settings
+
+Settings-এর মধ্যে আলাদা AI Configuration Page থাকবে।
+
+- Gemini API Key
+- Grok API Key
+- Provider Selection
+- Model Selection
+- Test Connection
+- Enable / Disable AI
+- API Usage Information
+- Data Sharing Permission
+- Secure Key Storage
+- Delete API Key
+
+API Key সোর্স কোডে Hardcode করবে না।
+
+ব্যবহারকারীর অনুমতি ছাড়া খামারের ব্যক্তিগত তথ্য বাইরের AI Service-এ পাঠাবে না।
+
+ইন্টারনেট না থাকলে স্থানীয় Database Query দিয়ে মৌলিক প্রশ্নগুলোর উত্তর দিতে হবে।
+
+AI কোনো কাল্পনিক পশু, মূল্য, চিকিৎসা, টিকার সময়সূচি বা আর্থিক তথ্য তৈরি করবে না।
+
+
+---
+
+২১. Farm Expansion Simulator
+
+আমি ভবিষ্যতে খামার বড় করতে চাইলে অ্যাপ সম্ভাব্য হিসাব দেখাবে।
+
+উদাহরণ—
+
+৫টি থেকে ১০, ২০, ৫০, ১০০, ২০০ অথবা ৫০০টি প্রাণী।
+
+হিসাব করবে—
+
+- প্রয়োজনীয় মূলধন
+- পশু ক্রয়ের খরচ
+- প্রয়োজনীয় জমি
+- শেডের জায়গা
+- খাদ্যের প্রয়োজন
+- ঘাসের জমি
+- পানির প্রয়োজন
+- শ্রমিক
+- চিকিৎসা বাজেট
+- টিকার বাজেট
+- মাসিক খরচ
+- সম্ভাব্য আয়
+- সম্ভাব্য লাভ
+- Break-even Period
+- Inventory Impact
+
+তিনটি Scenario থাকবে—
+
+- Conservative
+- Expected
+- Optimistic
+
+সবগুলো Forecast হিসেবে চিহ্নিত থাকবে এবং ব্যবহৃত অনুমান পরিবর্তন করা যাবে।
+
+
+---
+
+২২. Premium Home Dashboard
+
+Home Screen-এ থাকবে—
+
+Header
+
+- Tushar Green Agro Logo
+- খামারের নাম
+- বর্তমান তারিখ
+- Notification Bell
+- Search
+- Profile
+
+Summary Cards
+
+- মোট পশু-পাখি
+- সক্রিয় প্রাণী
+- অসুস্থ
+- গর্ভবতী
+- বিক্রিত
+- মৃত
+- আজকের টিকা
+- বাকি টিকা
+- Overdue
+- আজকের আয়
+- আজকের ব্যয়
+- মাসিক লাভ
+- খাদ্যের মজুত
+
+Main Sections
+
+- AI Daily Summary
+- আজকের কাজ
+- জরুরি সতর্কতা
+- Upcoming Vaccination
+- Pregnancy Overview
+- Feed Stock
+- Recent Activities
+- Income & Expense Chart
+- Animal Growth Chart
+- Quick Actions
+
+Floating Plus Button (+)
+
+চাপ দিলে সুন্দর Bottom Sheet খুলবে।
+
+- নতুন পশু যোগ
+- Batch Animal যোগ
+- ওজন যোগ
+- চিকিৎসা যোগ
+- টিকা যোগ
+- খাবার যোগ
+- আয় যোগ
+- ব্যয় যোগ
+- বিক্রয় যোগ
+- Reminder যোগ
+- নতুন কাজ
+- QR Scan
+
+
+---
+
+২৩. Bottom Navigation
+
+নিচে পাঁচটি প্রধান Navigation থাকবে।
+
+Navigation	কার্যক্রম
+
+🏠 হোম	Dashboard
+🐐 পশু-পাখি	Animal Management
+🔔 রিমাইন্ডার	Daily Reminder Inbox
+🌿 খামার	Feed, Finance, Inventory, Production
+☰ আরও	AI, Reports, Settings, Backup
+
+
+টিকা ও স্বাস্থ্য ব্যবস্থাপনা Home এবং Animal Profile থেকেও সরাসরি খোলা যাবে।
+
+সব স্ক্রিনে Android Back Button সঠিকভাবে কাজ করবে।
+
+
+---
+
+২৪. PIN Security System
+
+কোনো গুরুত্বপূর্ণ তথ্য Edit অথবা Delete করার আগে PIN প্রয়োজন হবে।
+
+PIN সেট করা না থাকলে প্রথমে PIN সেট করতে বলবে।
+
+PIN Setup
+
+- নতুন PIN
+- পুনরায় একই PIN
+- Show / Hide PIN
+- PIN Match Validation
+- Save Confirmation
+
+Change PIN
+
+- পুরোনো PIN
+- নতুন PIN
+- নতুন PIN পুনরায়
+
+PIN সঠিকভাবে যাচাই হলে পরিবর্তন হবে।
+
+Security Features
+
+- Optional Fingerprint
+- Biometric Authentication
+- Failed Attempt Protection
+- Auto Lock
+- Secure PIN Storage
+- Delete Confirmation
+- Edit History
+- Audit Log
+- Sensitive Action Protection
+
+সম্পন্ন চিকিৎসা, টিকা ও আর্থিক রেকর্ড সংশোধন করলে আগের তথ্য Audit History-তে সংরক্ষিত থাকবে।
+
+
+---
+
+২৫. Backup, Restore & Reports
+
+Backup
+
+- সম্পূর্ণ Offline Backup
+- ZIP Backup
+- Database Backup
+- Animal Photos
+- Documents
+- QR Identity
+- Vaccination History
+- Reminder History
+- Financial Records
+- Settings
+- Backup Integrity Check
+- Optional Encrypted Backup
+
+Restore করার আগে Backup যাচাই এবং বর্তমান Database-এর নিরাপদ কপি তৈরি করবে।
+
+Restore করার পর পুরোনো ID ও QR Code পরিবর্তন হবে না।
+
+Reports
+
+- Animal Report
+- Vaccination Report
+- Health Report
+- Treatment Report
+- Breeding Report
+- Feed Report
+- Fodder Report
+- Weight Report
+- Production Report
+- Financial Report
+- Inventory Report
+- Sales Report
+- Worker Report
+- Reminder Report
+
+Export Format
+
+- PDF
+- CSV
+- Excel-compatible
+- JSON
+- Print
+- Share
+
+বাংলা অক্ষর PDF-এ সঠিকভাবে Render হতে হবে।
+
+প্রতিটি রিপোর্টে Tushar Green Agro Branding থাকবে।
+
+
+---
+
+২৬. Android Background Notification Architecture
+
+বর্তমান Android Architecture অনুযায়ী নিচের প্রযুক্তি ব্যবহার করো।
+
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Room Database
+- MVVM
+- Repository Pattern
+- Kotlin Coroutines
+- StateFlow
+- WorkManager
+- NotificationManager
+- Notification Channels
+- Android Keystore
+- CameraX
+- ML Kit QR Scanner
+- DataStore
+- Dependency Injection
+
+প্রয়োজনীয় Components—
+
+AnimalRegistrationRepository
+AutomaticVaccinationScheduleEngine
+SmartVaccinationReminderEngine
+GroupVaccinationEngine
+VaccinationRepository
+ReminderRepository
+DailyReminderInboxRepository
+NotificationScheduler
+VaccinationReconciliationWorker
+DailyReminderWorker
+InventoryRepository
+FeedFormulaCalculator
+NutritionCalculator
+FinancialCalculationEngine
+FarmExpansionSimulator
+AIContextProvider
+VaccinationDashboardViewModel
+ReminderInboxViewModel
+BackupRestoreManager
+AuditLogRepository
+
+বিদ্যমান সমতুল্য Component থাকলে সেটি উন্নত করবে।
+
+Notification Reliability
+
+- Android 13+ Notification Permission
+- Unique WorkManager Jobs
+- Offline Scheduling
+- Device Restart Reconciliation
+- Date Change Handling
+- Timezone Change Handling
+- App Resume Reconciliation
+- Duplicate Notification Prevention
+- Notification History
+- Deep Link Navigation
+- Permission Denied Handling
+- Optional Bangla Text-to-Speech
+
+অ্যাপ সাধারণভাবে বন্ধ থাকলেও Background Reminder কাজ করার ব্যবস্থা থাকবে।
+
+Android Force Stop, Battery Restriction এবং Permission Denial-এর সীমাবদ্ধতা Settings-এ পরিষ্কার দেখাবে।
+
+
+---
+
+২৭. Database Architecture
+
+বর্তমান Database সংরক্ষণ করে প্রয়োজন অনুযায়ী নিচের Entities যুক্ত বা উন্নত করো।
+
+animals
+species
+breeds
+animal_identity_ledger
+animal_relationships
+animal_documents
+animal_batches
+health_records
+disease_records
+treatment_records
+medication_records
+veterinary_visits
+vaccine_catalog
+vaccination_schedules
+vaccination_schedule_versions
+vaccination_records
+vaccination_tasks
+veterinary_reviews
+reminder_groups
+reminder_items
+reminder_settings
+notification_logs
+custom_reminders
+vaccine_inventory
+inventory_transactions
+feed_ingredients
+feed_recipes
+feed_recipe_versions
+feed_consumption
+fodder_plots
+fodder_harvests
+weight_records
+breeding_records
+pregnancy_records
+birth_records
+production_records
+income_records
+expense_records
+customers
+sales
+payments
+suppliers
+quarantine_records
+sheds
+pens
+workers
+farm_tasks
+assets
+audit_logs
+app_settings
+
+Database Rules
+
+- Unique Animal Identity
+- Foreign Keys
+- Referential Integrity
+- Unique Task Constraints
+- Indexed Search
+- Database Transactions
+- Safe Database Migration
+- No Destructive Migration
+- Duplicate Record Prevention
+- Immutable Historical Records
+- Auditable Corrections
+- Backup Compatibility
+
+তারিখ পরিবর্তন, DOB Edit, Vaccine Record Update এবং Schedule Update হলে Reconciliation Engine চালাবে।
+
+Completed History অপরিবর্তিত রেখে প্রয়োজনীয় ভবিষ্যৎ Task পুনরায় হিসাব করবে।
+
+বিক্রিত, মৃত অথবা স্থায়ীভাবে স্থানান্তরিত প্রাণীর ভবিষ্যৎ Reminder বন্ধ করবে এবং পুরোনো History সংরক্ষণ করবে।
+
+
+---
+
+২৮. Performance & UI Quality
+
+- Smooth Scrolling
+- Lazy Loading
+- Pagination
+- Background Database Operations
+- Image Compression
+- Image Caching
+- Responsive Mobile Layout
+- Bangla-friendly Typography
+- Rounded Cards
+- Soft Shadow
+- Minimal Glass Effect
+- Accessible Buttons
+- Loading State
+- Empty State
+- Error State
+- Undo যেখানে নিরাপদ
+- Double Click Protection
+- Form Validation
+- Search & Advanced Filters
+
+৫০০ থেকে ৫০০০ প্রাণীর রেকর্ড দিয়ে Performance Test করবে।
+
+ছোট Android ফোনেও কোনো Button, Text অথবা Card স্ক্রিনের বাইরে চলে যাবে না।
+
+Keyboard খোলা অবস্থায় Form ব্যবহার করা যাবে।
+
+
+---
+
+২৯. Mandatory Testing
+
+নিচের Test Case বাস্তবে পরীক্ষা করবে।
+
+Test	প্রত্যাশিত ফলাফল
+
+নতুন প্রাণী Registration	Permanent ID ও QR তৈরি
+DOB প্রদান	বয়স স্বয়ংক্রিয় হিসাব
+Verified Schedule	Automatic Vaccine Task
+৪৫ দিন পর টিকা	১৫ দিন পরে Reminder শুরু
+৭ দিন পর টিকা	তাৎক্ষণিক Reminder
+আজ টিকা	Due Today Notification
+টিকার সময় পার	Daily Overdue Reminder
+একই দিনে ১০ প্রাণী	একটি Group Notification
+১০টির মধ্যে ৬টি সম্পন্ন	৪টি Pending
+অজানা টিকার ইতিহাস	Veterinary Review
+Notification খোলা	Completed হবে না
+Snooze	Due Date পরিবর্তন হবে না
+রাত ১২টা	Inbox স্বয়ংক্রিয় পরিবর্তন
+অ্যাপ বন্ধ	Background Scheduling পরীক্ষা
+ফোন Restart	Reminder পুনর্মিলন
+Internet বন্ধ	Offline কার্যকারিতা
+DOB পরিবর্তন	Duplicate Task হবে না
+টিকা সম্পন্ন	সঠিক Stock Deduction
+একইবার দুইবার Save	Duplicate Expense হবে না
+প্রাণী বিক্রি	ভবিষ্যৎ Reminder বন্ধ
+ভুল PIN	Edit/Delete বন্ধ
+Backup Restore	ID ও QR অপরিবর্তিত
+Feed Formula ৯৭ কেজি	Validation Warning
+Finance Calculation	সঠিক আয়-ব্যয়
+AI Query	বাস্তব Database-এর তথ্য
+App Branding	Installed App-এ নতুন নাম
+
+
+Unit Test, Integration Test, Database Migration Test এবং Android Instrumentation Test তৈরি করবে।
+
+যে Test চালানো হয়নি সেটিকে Passed দেখাবে না।
+
+
+---
+
+৩০. Development Execution Order
+
+নিচের ধাপে কাজ সম্পন্ন করো।
+
+Phase 1 — Project Audit
+
+বর্তমান সোর্স কোড, Database, UI, API এবং সব Button পরীক্ষা।
+
+Phase 2 — Branding & Core
+
+Tushar Green Agro Branding, Animal Registration, Permanent ID, QR এবং Database Migration।
+
+Phase 3 — Automatic Vaccination
+
+Veterinary Schedule Library, Automatic Planner, Vaccination History এবং Reconciliation Engine।
+
+Phase 4 — Reminder System
+
+Daily Reminder Inbox, Group Notification, Midnight Update, WorkManager এবং Snooze।
+
+Phase 5 — Health & Nutrition
+
+Health, Treatment, Feed Formula Calculator, Nutrition, Inventory এবং Pregnancy।
+
+Phase 6 — Farm Management
+
+Finance, Production, Sales, Fodder, Worker, Shed, Water এবং অন্যান্য Module।
+
+Phase 7 — AI Integration
+
+Gemini, Grok, Offline Data Query, AI Assistant, Voice এবং Farm Simulator।
+
+Phase 8 — Security & Reports
+
+PIN, Biometric, Backup, Restore, Audit History এবং PDF Export।
+
+Phase 9 — Final Verification
+
+সব Button, Form, Database Operation, Notification, Offline Functionality এবং Android Build পরীক্ষা।
+
+
+---
+
+৩১. Final Delivery Requirements
+
+কাজ শেষে আমাকে বাংলায় বিস্তারিত জানাবে—
+
+1. আগে কোন কোন ফিচার ছিল।
+2. নতুন কোন কোন ফিচার যুক্ত হয়েছে।
+3. কোন কোন সমস্যা ঠিক করা হয়েছে।
+4. কোন ফিচার সম্পূর্ণ কার্যকর।
+5. কোন ফিচার আংশিক কার্যকর।
+6. কোন ফিচারের জন্য External API প্রয়োজন।
+7. কোন টিকার Schedule যাচাই করা হয়েছে।
+8. কোন Schedule এখনও Veterinary Review প্রয়োজন।
+9. কোন কোন Test Passed হয়েছে।
+10. কোন Test চালানো সম্ভব হয়নি।
+11. কোন কোন ফাইল পরিবর্তন হয়েছে।
+12. Database Migration কীভাবে করা হয়েছে।
+13. পুরোনো ডেটা কীভাবে সংরক্ষিত হয়েছে।
+14. Android APK Build-এর প্রকৃত ফলাফল।
+15. GitHub CI Build-এর ফলাফল, যদি চালানো হয়ে থাকে।
+16. APK তৈরি হলে Download Link।
+17. পুরোনো অ্যাপ নিরাপদে Update করার নিয়ম।
+
+FINAL STRICT INSTRUCTION
+
+Implement all requested features directly inside my existing project.
+
+Preserve existing working features, permanent animal identities, QR codes, database records and GitHub integration.
+
+The final official application name must be Tushar Green Agro.
+
+Automatic vaccination scheduling, daily reminders, grouped notifications, partial completion, offline functionality, veterinary verification, feed formula validation and data protection are the highest priorities.
+
+Do not stop after generating a dashboard, development plan or visual preview.
+
+Do not fabricate veterinary information, test results, build results or completed functionality.
+
+If the implementation is too large for a single response, continue phase by phase while maintaining the existing source code and a persistent implementation checklist.
+
+Start inspecting and implementing the existing project now.
+
+
+---
+
+বিশেষ করে খেয়াল রাখবে: তোমার দেওয়া খাবারের ছবিতে ১০০ কেজি লেখা থাকলেও যোগফল ৯৭ কেজি। আর টিকার বিভিন্ন ছবিতে সময়সূচির পার্থক্য রয়েছে। তাই প্রম্পটে এই দুই বিষয়ে স্বয়ংক্রিয় ভুল শনাক্তকরণ এবং যাচাইয়ের ব্যবস্থা রেখেছি, যাতে অ্যাপ ভুল তথ্যের ভিত্তিতে পশুর খাবার বা টিকার নির্দেশনা না দেয়।

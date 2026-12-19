@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TusharGreenAgro" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tga_forest</item>
+        <item name="android:statusBarColor">@color/tga_forest</item>
+        <item name="android:navigationBarColor">@color/tga_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.TusharGreenAgro.Launch" parent="Theme.TusharGreenAgro">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/tga_forest</item>
+        <item name="android:navigationBarColor">@color/tga_forest</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
