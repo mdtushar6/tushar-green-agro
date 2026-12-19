@@ -1,0 +1,40 @@
+name: Verify Android debug APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/debug-apk.yml']
+permissions:
+  contents: read
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Compile and verify fresh debug APK
+        shell: bash
+        run: |
+          gradle -p android-app :app:assembleDebug --console plain
+          apk=android-app/app/build/outputs/apk/debug/app-debug.apk
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          "$tools/apksigner" verify --verbose --print-certs "$apk"
+          "$tools/aapt" dump badging "$apk" > badging.txt
+          grep "^package: name='com.goatfarm.manager'.*versionName='2.1.0'" badging.txt
+          cp "$apk" ./app-debug.apk
+          sha256sum app-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-debug
+          path: app-debug.apk
+          if-no-files-found: error
+      - run: gradle -p android-app :app:testDebugUnitTest :app:lintDebug :app:compileDebugAndroidTestKotlin --continue
