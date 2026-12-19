@@ -555,8 +555,8 @@ class ReminderAndVaccinationTest {
         assertEquals("2024-12-16", SmartReminderEngine.computeDobFromAge("2026-12-16", 2, "YEARS"))
         assertEquals("হী", SmartReminderEngine.displayAnimalName("TAF-GT-000001", mapOf("TAF-GT-000001" to "হী"), true))
         assertEquals("TAF-GT-000099", SmartReminderEngine.displayAnimalName("TAF-GT-000099", emptyMap(), true))
-        assertEquals(11, ReminderSettingsConfig().notificationHour)
-        assertEquals(30, ReminderSettingsConfig().notificationMinute)
+        assertEquals(12, ReminderSettingsConfig().notificationHour)
+        assertEquals(0, ReminderSettingsConfig().notificationMinute)
     }
 
     @Test
